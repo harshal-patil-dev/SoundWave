@@ -1,0 +1,49 @@
+/* Main Application Layout */
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding-bottom: 124px;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  margin-left: 88px;
+}
+
+.page-content {
+  padding: 14px 32px 32px;
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.truncate-line {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.app-toast {
+  position: fixed;
+  bottom: 108px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #202124;
+  color: #FFFFFF;
+  padding: 10px 20px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 500;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  z-index: 120;
+  pointer-events: none;
+  max-width: calc(100vw - 32px);
+  text-align: center;
+}

@@ -1,0 +1,245 @@
+# SoundWave
+
+**Your Music, Your World.**
+
+SoundWave is a frontend music and podcast streaming web application built with React and Vite. Its objective is to provide a responsive, uninterrupted audio listening experience with persistent playback across pages, queue and playlist management, catalog discovery, real-time Web Audio visualization, and browser-based persistence.
+
+- **Repository:** [https://github.com/harshal-patil-dev/SoundWave](https://github.com/harshal-patil-dev/SoundWave)
+- **Demo Video (Loom / MP4):** `[Add Loom / MP4 Demo Link Here]`
+
+---
+
+## Project Overview & Objectives
+
+- Deliver continuous HTML5 `<audio>` playback across all routes via a single persistent player state (`MusicContext` + `useAudioPlayer`).
+- Support both royalty-free music tracks and spoken-word podcast episodes with adjustable playback speeds (`1x`–`2x`), shuffle, repeat (`off` / `all` / `one`), volume/mute, and Media Session controls.
+- Maintain a consistent warm cream (`#FFF8F0`) and crimson (`#AB140B`) global visual identity while dynamically extracting cover-art palettes strictly inside the Expanded Player stage.
+- Keep user interactions responsive with `localStorage` persistence, accessible modal/drawer focus management, keyboard shortcuts, and genuine asynchronous loading states.
+
+---
+
+## Actual Implemented Features
+
+### Playback & Persistent Player
+- **Persistent Mini Player (`PlayerBar`) & Expanded Player (`ExpandedPlayer`):** Uninterrupted audio playback when navigating between pages, with play/pause, previous/next, seek scrubber, volume slider, mute toggle, playback speed (`1x`, `1.25x`, `1.5x`, `2x`), shuffle, and repeat (`off`, `all`, `one`).
+- **Audio Loading & Buffering States:** Displays real `<audio>` loading/buffering indicators (`isAudioLoading`) in `PlayerBar`, `PlayerControls`, and `ExpandedPlayer`, plus inline retry controls when playback or autoplay errors occur.
+- **Media Session API:** Integrates `navigator.mediaSession` track metadata, artwork, playback state, position state, and hardware/OS media key handlers.
+
+### Recently Played & Listening History
+- **Recently Played Section on Home (`HomePage.jsx`):** Uses the listening history in `MusicContext` / `localStorage` to display tracks and episodes in reverse chronological order (most recently played first), up to 12 stored items (showing up to 6 on Home).
+- **Automatic Deduplication & Position Updates:** Replaying an item moves it to the top of the list instead of creating duplicate entries. Starting playback from track cards, the Featured Release banner, the Mini Player, the Queue, or keyboard shortcuts updates history accurately.
+- **Empty State & See All:** Displays a clean empty state when no listening history exists (no hardcoded fake listening history). When history exists, **See All** opens `/library?tab=recent`, which preserves reverse-chronological order alongside search, genre filters, and playback controls.
+
+### Meaningful Skeleton Loading States
+- **Reusable Skeleton Primitives (`src/components/common/Skeleton.jsx`):** Provides `Skeleton` and `MediaSkeleton` styled with SoundWave's warm cream/crimson shimmer palette (and a dark-stage variant for the Expanded Player), respecting `prefers-reduced-motion`.
+- **Asynchronous Artwork Loading (`src/components/common/CoverImage.jsx`):** Renders `MediaSkeleton` inside exact container dimensions while cover artwork is asynchronously fetched/decoded—preventing layout shift and removing the skeleton as soon as `onLoad` or `onError` fires.
+- **Zero Fake Delays:** Already-cached or inline images resolve synchronously in `useLayoutEffect` without flashing skeletons, and synchronous local catalog filtering renders immediately without artificial `setTimeout` delays.
+
+### Queue & Playlist Management
+- **Interactive Queue (`QueueDrawer` & `QueuePanel`):** Drag-and-drop reordering, move up/down buttons, play next, add to queue, remove item, and clear upcoming tracks.
+- **Playlists (`/playlists`, `/playlists/:id`):** Create, rename/edit descriptions, and delete custom playlists; add tracks via drag-and-drop onto playlist cards, the track context menu (`···` or right-click), or quick-add suggestions on `PlaylistDetail`.
+
+### Discovery, Search & Detail Views
+- **Home & Explore (`/`, `/explore`):** Featured Release banner, Your Top Artists, Recently Played, Listening Highlights, Podcast Shows, and dynamic **Made for You** mixes built from local liked and recently played history.
+- **Library & Instant Search (`/library` + Topbar `SearchBar`):** Live topbar search dropdown and Library filtering by tab (`All Audio`, `Songs`, `Podcasts`, `Liked`, `Recent`, `Collections`, `Artists`), genre, and sort order (`Featured`, `Title A–Z`, `Artist`, `Duration`).
+- **Detail Pages:** Dedicated views for Albums/Collections (`/album/:id`), Artists (`/artist/:id`), Podcasts (`/podcast/:id`), and Playlists (`/playlists/:id`).
+
+### Audio Visualizer, Scoped Adaptive Theme & Accessibility
+- **Web Audio Canvas Visualizer (`AudioVisualizer.jsx`):** Real-time `AnalyserNode` spectrum rendered on HTML5 `<canvas>` with **Bars** and **Wave** modes in the Expanded Player (plus a compact live spectrum bar), with Safari/iOS-safe `AudioContext` setup and `roundRect` fallback.
+- **Expanded-Player-Only Adaptive Theme (`colorTheme.js`):** Extracts dominant and accent hues from the active track's cover art and applies them exclusively to `.expanded-player-overlay` (toggleable in Settings), leaving the global cream/crimson interface unchanged.
+- **Accessible Dialogs & Menus (`useDialogAccessibility.js`):** Portal-mounted overlays with focus trapping, `Escape` dismissal, scroll locking, focus restoration, and background `inert` / `aria-hidden` handling.
+
+---
+
+## Tech Stack
+
+| Technology | Version / API | Role |
+| --- | --- | --- |
+| React & React DOM | `^19.3.1` | Component UI & application state |
+| React Router DOM | `^7.18.5` | Client-side SPA routing |
+| Vite | `^8.3.5` | Dev server & production bundler |
+| Phosphor Icons | `@phosphor-icons/react` `^2.1.10` | UI, navigation, and player icons |
+| Modular CSS | Custom CSS variables & stylesheets | Cream/crimson theme & responsive layouts |
+| HTML5 `<audio>` & Web Audio API | `AudioContext`, `AnalyserNode` | Playback, procedural WAV synthesis, and visualizer analysis |
+| HTML5 Canvas 2D | `<canvas>` | Real-time Bars & Wave audio visualization |
+| Media Session API | `navigator.mediaSession` | OS/browser media controls & metadata |
+| Web Storage API | `localStorage` | Browser-local state persistence |
+| ESLint | `^10.13.0` | Static linting & React Hooks checks |
+
+---
+
+## Installation & Run Commands
+
+### Prerequisites
+- Node.js (v20.19+ or v22.12+ recommended)
+- npm
+
+### Setup & Local Development
+
+```bash
+git clone https://github.com/harshal-patil-dev/SoundWave.git
+cd SoundWave
+npm install
+npm run dev
+```
+
+The Vite development server starts on `http://localhost:3000` (`vite --host 0.0.0.0 --port 3000`).
+
+### Production Build, Preview & Lint
+
+```bash
+npm run build     # Build production assets into dist/
+npm run preview   # Preview the production build locally
+npm run lint      # Run ESLint across the project
+```
+
+---
+
+## Project Folder Structure
+
+```text
+SoundWave/
+├── public/
+│   ├── audio/                    # 8 local demo MP3 music tracks
+│   ├── images/
+│   │   └── soundwave-logo.png
+│   └── podcasts/                 # 4 local spoken-word podcast MP3 episodes
+├── src/
+│   ├── assets/
+│   │   └── images/               # 19 WebP track, collection, mix, and podcast covers
+│   ├── components/
+│   │   ├── common/
+│   │   │   ├── CoverImage.jsx    # Async artwork loader with skeleton & fallback
+│   │   │   ├── SectionHeader.jsx
+│   │   │   ├── SettingsModal.jsx
+│   │   │   ├── Skeleton.jsx      # Reusable cream/crimson & dark skeleton primitives
+│   │   │   └── TrackContextMenu.jsx
+│   │   └── layout/
+│   │       ├── MainLayout.jsx
+│   │       ├── PlayerBar.jsx
+│   │       ├── Sidebar.jsx
+│   │       └── Topbar.jsx
+│   ├── context/
+│   │   └── MusicContext.jsx      # Global playback, queue, history, playlists & persistence
+│   ├── features/
+│   │   ├── home/
+│   │   │   └── HomePage.jsx
+│   │   ├── library/
+│   │   │   └── LibraryGrid.jsx
+│   │   ├── music/
+│   │   │   ├── AlbumCard.jsx
+│   │   │   ├── ArtistCard.jsx
+│   │   │   └── SongCard.jsx
+│   │   ├── player/
+│   │   │   ├── AudioVisualizer.jsx
+│   │   │   ├── ExpandedPlayer.jsx
+│   │   │   ├── PlayerControls.jsx
+│   │   │   ├── QueueDrawer.jsx
+│   │   │   ├── QueuePanel.jsx
+│   │   │   └── SyncedLyrics.jsx  # Graceful unavailable fallback & Track Details card
+│   │   ├── playlist/
+│   │   │   └── PlaylistCard.jsx
+│   │   └── search/
+│   │       └── SearchBar.jsx
+│   ├── hooks/
+│   │   ├── useAudioPlayer.js
+│   │   └── useDialogAccessibility.js
+│   ├── pages/
+│   │   ├── AlbumDetail.jsx
+│   │   ├── ArtistDetail.jsx
+│   │   ├── Explore.jsx
+│   │   ├── Home.jsx
+│   │   ├── Library.jsx
+│   │   ├── NotFound.jsx
+│   │   ├── PlaylistDetail.jsx
+│   │   ├── Playlists.jsx
+│   │   └── PodcastDetail.jsx
+│   ├── routes/
+│   │   └── AppRoutes.jsx
+│   ├── services/
+│   │   └── musicService.js       # Local catalog metadata, mixes & localStorage helpers
+│   ├── styles/
+│   │   ├── cards.css
+│   │   ├── features.css
+│   │   ├── home.css
+│   │   ├── layout.css
+│   │   ├── player.css
+│   │   ├── responsive.css
+│   │   ├── sidebar.css
+│   │   ├── topbar.css
+│   │   └── variables.css
+│   ├── utils/
+│   │   ├── audioSynth.js         # Offline procedural WAV generator
+│   │   ├── colorTheme.js         # Artwork palette extractor for Expanded Player
+│   │   └── formatTime.js
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── bun.lock
+├── eslint.config.js
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## Keyboard Shortcuts
+
+Active globally outside text inputs, open context menus, and settings dialogs (press `?` to view inside Settings):
+
+| Shortcut | Action |
+| --- | --- |
+| `Space` | Play / Pause |
+| `Left` / `J` | Seek backward 5s |
+| `Right` / `L` | Seek forward 5s |
+| `Shift + Left` / `Shift + Right` | Previous / Next track |
+| `Up` / `Down` | Volume up / down (5% step) |
+| `M` | Mute / Unmute |
+| `S` | Toggle Shuffle |
+| `R` | Cycle Repeat mode (`off` / `all` / `one`) |
+| `F` | Toggle Expanded Player |
+| `Q` | Toggle Queue drawer |
+| `?` | Open Settings & Shortcuts modal |
+| `Escape` | Close active modal, drawer, or context menu |
+
+---
+
+## `localStorage` Persistence Details
+
+User state is automatically saved to and restored from browser `localStorage` under the key `soundwave_state_v1` (`src/services/musicService.js` & `src/context/MusicContext.jsx`).
+
+Persisted fields:
+- `queueIds`, `currentIndex`, and `currentTime` (playback position in seconds)
+- `volume`, `isMuted`, `shuffle`, `repeatMode`, and `playbackRate`
+- `likedIds` (saved favorites)
+- `playlists` (user-created and modified playlists)
+- `recentlyPlayedIds` (up to 12 deduplicated track/episode IDs in reverse chronological order; existing saved arrays are normalized and validated for backward compatibility, while fresh sessions start empty `[]` with no fake history)
+- `adaptiveTheme` (Expanded Player adaptive artwork colors preference)
+
+All saved data can be cleared and restored to defaults via **Settings → Reset Local Data** (which resets `recentlyPlayedIds` to `[]`).
+
+---
+
+## Audio & Podcast Assets
+
+SoundWave includes 15 playable items defined in `src/services/musicService.js`:
+- **8 Local Royalty-Free Music MP3s** (`/public/audio/*.mp3`) by independent creators (`vibemode`, `Alex Morgan`, `Nastelbom`, `sub_clair`, `Loksii`, `StudioKolomna`).
+- **4 Local Podcast Episodes** (`/public/podcasts/*.mp3`) organized across 2 feeds (*Uploaded Podcasts — Feed A* and *Uploaded Podcasts — Feed B*).
+- **3 Procedural Synthetic Audio Tracks** (`SoundWave Synth`) generated client-side as WAV blobs via `src/utils/audioSynth.js` for zero-CORS offline playback and Web Audio visualization.
+
+---
+
+## Known Limitations & Intentionally Excluded Features
+
+1. **Time-Synced Lyrics Are Not Implemented:** Time-synced lyrics are intentionally excluded because the available royalty-free tracks in this project do not provide verified timestamped lyric data. Rather than fabricating lyrics or inventing inaccurate timestamps, the Expanded Player displays a clean unavailable fallback notice alongside a Track Details card (`src/features/player/SyncedLyrics.jsx`).
+2. **Local Demo Audio & Mock Catalog:** The application uses bundled local demo audio/podcast files and client-side catalog metadata rather than a production streaming backend or commercial music licensing API.
+3. **Browser-Local Persistence Only:** All user data (queue, playlists, liked items, listening history, and playback preferences) is stored locally in the browser via `localStorage`; user accounts, authentication, and cloud synchronization are not included.
+
+---
+
+## Developer
+
+**Harshal Patil** — [https://github.com/harshal-patil-dev/SoundWave](https://github.com/harshal-patil-dev/SoundWave)

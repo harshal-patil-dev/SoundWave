@@ -1,0 +1,180 @@
+@import "./styles/variables.css";
+
+:root {
+  font-family: var(--font-body);
+  color: var(--text);
+  background: var(--background);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100%;
+  overflow-x: clip;
+}
+
+body {
+  width: 100%;
+  max-width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--background);
+  color: var(--text);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-heading);
+  color: var(--text);
+}
+
+.cover-image-wrap {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: inherit;
+}
+
+.cover-image-wrap.round {
+  border-radius: 50%;
+}
+
+.cover-image-wrap > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  opacity: 0;
+  transition: opacity 0.22s ease, transform 0.25s ease;
+}
+
+.cover-image-wrap > img.is-loaded {
+  opacity: 1;
+}
+
+.cover-fallback {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(135deg, var(--soft-pink) 0%, var(--surface-soft) 100%);
+  color: var(--primary);
+}
+
+.cover-fallback.round {
+  border-radius: 50%;
+}
+
+/* Reusable Skeleton Loading Primitives */
+@keyframes swSkeletonShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.sw-skeleton {
+  display: block;
+  border-radius: var(--radius-sm);
+  background-color: var(--surface-soft);
+  background-image: linear-gradient(
+    105deg,
+    var(--surface-soft) 0%,
+    var(--surface-soft) 36%,
+    var(--surface-blush) 48%,
+    rgba(171, 20, 11, 0.08) 52%,
+    var(--surface-soft) 64%,
+    var(--surface-soft) 100%
+  );
+  background-size: 240% 100%;
+  animation: swSkeletonShimmer 1.4s ease-in-out infinite;
+}
+
+.sw-skeleton--dark {
+  background-color: rgba(255, 255, 255, 0.08);
+  background-image: linear-gradient(
+    105deg,
+    rgba(255, 255, 255, 0.06) 0%,
+    rgba(255, 255, 255, 0.06) 36%,
+    rgba(255, 255, 255, 0.16) 50%,
+    rgba(255, 255, 255, 0.06) 64%,
+    rgba(255, 255, 255, 0.06) 100%
+  );
+}
+
+.sw-skeleton--circle {
+  border-radius: 50%;
+}
+
+.sw-skeleton--pill {
+  border-radius: 999px;
+}
+
+.sw-skeleton--text {
+  height: 0.9em;
+  border-radius: 6px;
+}
+
+.sw-skeleton-media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sw-skeleton {
+    animation: none;
+    background-image: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
