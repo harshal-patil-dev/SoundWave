@@ -1,15 +1,58 @@
+<div align="center">
+
+<img src="public/images/soundwave-logo.png" alt="SoundWave Logo" width="140"/>
+
 # SoundWave
 
 **Your Music, Your World.**
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-soundwave--glynac.vercel.app-AB140B?style=for-the-badge&logo=vercel&logoColor=white)](https://soundwave-glynac.vercel.app/)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-harshal--patil--dev%2FSoundWave-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshal-patil-dev/SoundWave)
+
+![React](https://img.shields.io/badge/React-19.x-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-8.x-646CFF?style=flat-square&logo=vite&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-7.x-CA4245?style=flat-square&logo=reactrouter&logoColor=white)
+![Web Audio API](https://img.shields.io/badge/Web_Audio_API-Real--time-AB140B?style=flat-square)
+![Media Session API](https://img.shields.io/badge/Media_Session_API-Integrated-333333?style=flat-square)
+![localStorage](https://img.shields.io/badge/Persistence-localStorage-F7A81D?style=flat-square&logo=googlechrome&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-10.x-4B32C3?style=flat-square&logo=eslint&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-AB140B?style=flat-square)
+
+</div>
+
+---
+
 SoundWave is a frontend music and podcast streaming web application built with React and Vite. Its objective is to provide a responsive, uninterrupted audio listening experience with persistent playback across pages, queue and playlist management, catalog discovery, real-time Web Audio visualization, and browser-based persistence.
 
-- **Repository:** [https://github.com/harshal-patil-dev/SoundWave](https://github.com/harshal-patil-dev/SoundWave)
+- **Repository:** [github.com/harshal-patil-dev/SoundWave](https://github.com/harshal-patil-dev/SoundWave)
+- **Live Demo:** [soundwave-glynac.vercel.app](https://soundwave-glynac.vercel.app/)
 - **Demo Video (Loom / MP4):** `[Add Loom / MP4 Demo Link Here]`
 
 ---
 
-## Project Overview & Objectives
+## 📑 Table of Contents
+
+- [Project Overview & Objectives](#-project-overview--objectives)
+- [Features](#-actual-implemented-features)
+  - [Playback & Persistent Player](#playback--persistent-player)
+  - [Recently Played & Listening History](#recently-played--listening-history)
+  - [Skeleton Loading States](#-meaningful-skeleton-loading-states)
+  - [Queue & Playlist Management](#queue--playlist-management)
+  - [Discovery, Search & Detail Views](#discovery-search--detail-views)
+  - [Lyrics, Transcripts & Instrumental Detection](#-synchronized-lyrics-instrumental-detection--podcast-transcripts)
+  - [Visualizer, Theme & Accessibility](#-audio-visualizer-scoped-adaptive-theme--accessibility)
+- [Tech Stack](#-tech-stack)
+- [Installation & Run Commands](#-installation--run-commands)
+- [Project Folder Structure](#-project-folder-structure)
+- [Keyboard Shortcuts](#-keyboard-shortcuts)
+- [localStorage Persistence Details](#-localstorage-persistence-details)
+- [Audio, Lyrics & Podcast Assets](#-audio-lyrics--podcast-assets)
+- [Known Limitations & Scope](#-known-limitations--scope)
+- [Connect with Me](#-connect-with-me)
+
+---
+
+## 🎯 Project Overview & Objectives
 
 - Deliver continuous HTML5 `<audio>` playback across all routes via a single persistent player state (`MusicContext` + `useAudioPlayer`).
 - Support both royalty-free music tracks and spoken-word podcast episodes with adjustable playback speeds (`1x`–`2x`), shuffle, repeat (`off` / `all` / `one`), volume/mute, and Media Session controls.
@@ -18,7 +61,7 @@ SoundWave is a frontend music and podcast streaming web application built with R
 
 ---
 
-## Actual Implemented Features
+## ✨ Actual Implemented Features
 
 ### Playback & Persistent Player
 
@@ -32,10 +75,10 @@ SoundWave is a frontend music and podcast streaming web application built with R
 - **Automatic Deduplication & Position Updates:** Replaying an item moves it to the top of the list instead of creating duplicate entries. Starting playback from track cards, the Featured Release banner, the Mini Player, the Queue, or keyboard shortcuts updates history accurately.
 - **Empty State & See All:** Displays a clean empty state when no listening history exists (no hardcoded fake listening history). When history exists, **See All** opens `/library?tab=recent`, which preserves reverse-chronological order alongside search, genre filters, and playback controls.
 
-### Meaningful Skeleton Loading States
+### 🦴 Meaningful Skeleton Loading States
 
 - **Reusable Skeleton Primitives (`src/components/common/Skeleton.jsx`):** Provides `Skeleton` and `MediaSkeleton` styled with SoundWave's warm cream/crimson shimmer palette (and a dark-stage variant for the Expanded Player), respecting `prefers-reduced-motion`.
-- **Asynchronous Artwork Loading (`src/components/common/CoverImage.jsx`):** Renders `MediaSkeleton` inside exact container dimensions while cover artwork is asynchronously fetched/decoded—preventing layout shift and removing the skeleton as soon as `onLoad` or `onError` fires.
+- **Asynchronous Artwork Loading (`src/components/common/CoverImage.jsx`):** Renders `MediaSkeleton` inside exact container dimensions while cover artwork is asynchronously fetched/decoded — preventing layout shift and removing the skeleton as soon as `onLoad` or `onError` fires.
 - **Zero Fake Delays:** Already-cached or inline images resolve synchronously in `useLayoutEffect` without flashing skeletons, and synchronous local catalog filtering renders immediately without artificial `setTimeout` delays.
 
 ### Queue & Playlist Management
@@ -49,13 +92,13 @@ SoundWave is a frontend music and podcast streaming web application built with R
 - **Library & Instant Search (`/library` + Topbar `SearchBar`):** Live topbar search dropdown and Library filtering by tab (`All Audio`, `Songs`, `Podcasts`, `Liked`, `Recent`, `Collections`, `Artists`), genre, and sort order (`Featured`, `Title A–Z`, `Artist`, `Duration`).
 - **Detail Pages:** Dedicated views for Albums/Collections (`/album/:id`), Artists (`/artist/:id`), Podcasts (`/podcast/:id`), and Playlists (`/playlists/:id`).
 
-### Synchronized Lyrics, Instrumental Detection & Podcast Transcripts
+### 🎤 Synchronized Lyrics, Instrumental Detection & Podcast Transcripts
 
 - **Time-Synced Music Lyrics (`SyncedLyrics.jsx`, `lyricsService.js`, `lrcParser.js`):** Lazily fetches, caches, and parses `.lrc` files from `public/lyrics/` with `AbortController` cancellation, binary-search active cue lookup, accent-tinted active-line highlighting, click-to-seek, automatic center scrolling, and a 5-second manual-scroll pause with **Sync to current line**.
 - **Automatic Instrumental Detection (`InstrumentalVisualizer.jsx`):** Automatically detects instrumental LRC markers (`[ti:Instrumental]` / `[Instrumental]`) across instrumental tracks and renders an adaptive, audio-driven canvas visualizer with **Bars** (symmetrical 44-band perceptual frequency spectrum with peak ticks) and **Wave** (zero-crossing-triggered oscilloscope spline with harmonic echo and spectral underlay) modes.
 - **Synchronized Podcast Transcripts & Episode Info (`EpisodeInfoPanel.jsx`):** Expands podcast episodes into a 3-tab right panel (**Transcript**, **Episode Info**, **Up Next Queue**) backed by 4 time-synced `.lrc` transcripts in `public/transcripts/`, full-sentence wrapping, click-to-seek, and active-segment highlighting.
 
-### Audio Visualizer, Scoped Adaptive Theme & Accessibility
+### 📊 Audio Visualizer, Scoped Adaptive Theme & Accessibility
 
 - **Web Audio Canvas Visualizers (`AudioVisualizer.jsx` & `InstrumentalVisualizer.jsx`):** Real-time `AnalyserNode` (`fftSize = 512`) visualization rendered on HTML5 `<canvas>` with **Bars** and **Wave** modes driven directly by live frequency and time-domain audio data. Includes smoothed audio analysis, responsive animation handling, smooth pause settling, Safari/iOS-safe `AudioContext` setup and resumption, and `roundRect` fallback.
 - **Live Instrumental Visualization:** Instrumental tracks use an audio-driven visualizer with 44 symmetrical frequency bands, peak indicators, a live waveform ribbon, and audio-reactive energy effects. The animation handles temporary zero-size canvas measurements and reduced-motion preferences.
@@ -64,7 +107,7 @@ SoundWave is a frontend music and podcast streaming web application built with R
 
 ---
 
-## Tech Stack
+## 🛠 Tech Stack
 
 | Technology                      | Version / API                      | Role                                                        |
 | ------------------------------- | ---------------------------------- | ----------------------------------------------------------- |
@@ -81,7 +124,7 @@ SoundWave is a frontend music and podcast streaming web application built with R
 
 ---
 
-## Installation & Run Commands
+## 🚀 Installation & Run Commands
 
 ### Prerequisites
 
@@ -109,7 +152,10 @@ npm run lint      # Run ESLint across the project
 
 ---
 
-## Project Folder Structure
+## 📁 Project Folder Structure
+
+<details>
+<summary>📁 Click to expand full folder tree</summary>
 
 ```text
 SoundWave/
@@ -185,8 +231,7 @@ SoundWave/
 │   │   ├── player.css
 │   │   ├── responsive.css
 │   │   ├── sidebar.css
-│   │   ├── topbar.css
-│   │   └── variables.css
+│   │   └── topbar.css
 │   ├── utils/
 │   │   ├── audioSynth.js         # Offline procedural WAV generator
 │   │   ├── colorTheme.js         # Artwork palette extractor for Expanded Player
@@ -207,9 +252,11 @@ SoundWave/
 └── README.md
 ```
 
+</details>
+
 ---
 
-## Keyboard Shortcuts
+## ⌨️ Keyboard Shortcuts
 
 Active globally outside text inputs, open context menus, and settings dialogs (press `?` to view inside Settings):
 
@@ -230,7 +277,7 @@ Active globally outside text inputs, open context menus, and settings dialogs (p
 
 ---
 
-## `localStorage` Persistence Details
+## 💾 `localStorage` Persistence Details
 
 User state is automatically saved to and restored from browser `localStorage` under the key `soundwave_state_v1` (`src/services/musicService.js` & `src/context/MusicContext.jsx`).
 
@@ -247,7 +294,7 @@ All saved data can be cleared and restored to defaults via **Settings → Reset 
 
 ---
 
-## Audio, Lyrics & Podcast Assets
+## 🎵 Audio, Lyrics & Podcast Assets
 
 SoundWave includes 15 playable items defined in `src/services/musicService.js`:
 
@@ -257,7 +304,7 @@ SoundWave includes 15 playable items defined in `src/services/musicService.js`:
 
 ---
 
-## Known Limitations & Scope
+## ⚠️ Known Limitations & Scope
 
 1. **Synthetic Demo Tracks:** The 3 procedural Web Audio fallback tracks (`Synthetic Demo 01–03`) do not have vocal lyric files and display the unavailable fallback alongside Track Details.
 2. **Local Demo Audio & Catalog:** The application uses bundled local audio/podcast MP3s, LRC lyrics/transcripts, and client-side catalog metadata rather than a production streaming backend.
@@ -265,6 +312,31 @@ SoundWave includes 15 playable items defined in `src/services/musicService.js`:
 
 ---
 
-## Developer
+## 👨‍💻 Developer & Connect with Me
 
-**Harshal Patil** — [https://github.com/harshal-patil-dev/SoundWave](https://github.com/harshal-patil-dev/SoundWave)
+**Harshal Patil** — Creator & Developer of SoundWave.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-harshal--patil--dev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshal-patil-dev)
+[![GitHub](https://img.shields.io/badge/GitHub-harshal--patil--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harshal-patil-dev)
+[![Live Project](https://img.shields.io/badge/Live_Project-SoundWave-AB140B?style=for-the-badge&logo=vercel&logoColor=white)](https://soundwave-glynac.vercel.app/)
+
+</div>
+
+- **LinkedIn:** [https://www.linkedin.com/in/harshal-patil-dev](https://www.linkedin.com/in/harshal-patil-dev)
+- **GitHub:** [https://github.com/harshal-patil-dev](https://github.com/harshal-patil-dev)
+- **Live Demo:** [https://soundwave-glynac.vercel.app/](https://soundwave-glynac.vercel.app/)
+- **Portfolio:** `[Add Portfolio Link Here]`
+- **Email:** `[Add Email Here]`
+- **Demo Video (Loom / MP4):** `[Add Loom / MP4 Demo Link Here]`
+
+---
+
+<div align="center">
+
+If you liked this project, please ⭐ star the repo — it really helps!
+
+[![Star Repo](https://img.shields.io/badge/⭐_Star-SoundWave_Frontend-AB140B?style=for-the-badge)](https://github.com/harshal-patil-dev/SoundWave/stargazers)
+
+</div>
