@@ -21,36 +21,44 @@ SoundWave is a frontend music and podcast streaming web application built with R
 ## Actual Implemented Features
 
 ### Playback & Persistent Player
+
 - **Persistent Mini Player (`PlayerBar`) & Expanded Player (`ExpandedPlayer`):** Uninterrupted audio playback when navigating between pages, with play/pause, previous/next, seek scrubber, volume slider, mute toggle, playback speed (`1x`, `1.25x`, `1.5x`, `2x`), shuffle, and repeat (`off`, `all`, `one`).
 - **Audio Loading & Buffering States:** Displays real `<audio>` loading/buffering indicators (`isAudioLoading`) in `PlayerBar`, `PlayerControls`, and `ExpandedPlayer`, plus inline retry controls when playback or autoplay errors occur.
 - **Media Session API:** Integrates `navigator.mediaSession` track metadata, artwork, playback state, position state, and hardware/OS media key handlers.
 
 ### Recently Played & Listening History
+
 - **Recently Played Section on Home (`HomePage.jsx`):** Uses the listening history in `MusicContext` / `localStorage` to display tracks and episodes in reverse chronological order (most recently played first), up to 12 stored items (showing up to 6 on Home).
 - **Automatic Deduplication & Position Updates:** Replaying an item moves it to the top of the list instead of creating duplicate entries. Starting playback from track cards, the Featured Release banner, the Mini Player, the Queue, or keyboard shortcuts updates history accurately.
 - **Empty State & See All:** Displays a clean empty state when no listening history exists (no hardcoded fake listening history). When history exists, **See All** opens `/library?tab=recent`, which preserves reverse-chronological order alongside search, genre filters, and playback controls.
 
 ### Meaningful Skeleton Loading States
+
 - **Reusable Skeleton Primitives (`src/components/common/Skeleton.jsx`):** Provides `Skeleton` and `MediaSkeleton` styled with SoundWave's warm cream/crimson shimmer palette (and a dark-stage variant for the Expanded Player), respecting `prefers-reduced-motion`.
 - **Asynchronous Artwork Loading (`src/components/common/CoverImage.jsx`):** Renders `MediaSkeleton` inside exact container dimensions while cover artwork is asynchronously fetched/decoded—preventing layout shift and removing the skeleton as soon as `onLoad` or `onError` fires.
 - **Zero Fake Delays:** Already-cached or inline images resolve synchronously in `useLayoutEffect` without flashing skeletons, and synchronous local catalog filtering renders immediately without artificial `setTimeout` delays.
 
 ### Queue & Playlist Management
+
 - **Interactive Queue (`QueueDrawer` & `QueuePanel`):** Drag-and-drop reordering, move up/down buttons, play next, add to queue, remove item, and clear upcoming tracks.
 - **Playlists (`/playlists`, `/playlists/:id`):** Create, rename/edit descriptions, and delete custom playlists; add tracks via drag-and-drop onto playlist cards, the track context menu (`···` or right-click), or quick-add suggestions on `PlaylistDetail`.
 
 ### Discovery, Search & Detail Views
+
 - **Home & Explore (`/`, `/explore`):** Featured Release banner, Your Top Artists, Recently Played, Listening Highlights, Podcast Shows, and dynamic **Made for You** mixes built from local liked and recently played history.
 - **Library & Instant Search (`/library` + Topbar `SearchBar`):** Live topbar search dropdown and Library filtering by tab (`All Audio`, `Songs`, `Podcasts`, `Liked`, `Recent`, `Collections`, `Artists`), genre, and sort order (`Featured`, `Title A–Z`, `Artist`, `Duration`).
 - **Detail Pages:** Dedicated views for Albums/Collections (`/album/:id`), Artists (`/artist/:id`), Podcasts (`/podcast/:id`), and Playlists (`/playlists/:id`).
 
 ### Synchronized Lyrics, Instrumental Detection & Podcast Transcripts
+
 - **Time-Synced Music Lyrics (`SyncedLyrics.jsx`, `lyricsService.js`, `lrcParser.js`):** Lazily fetches, caches, and parses `.lrc` files from `public/lyrics/` with `AbortController` cancellation, binary-search active cue lookup, accent-tinted active-line highlighting, click-to-seek, automatic center scrolling, and a 5-second manual-scroll pause with **Sync to current line**.
 - **Automatic Instrumental Detection (`InstrumentalVisualizer.jsx`):** Automatically detects instrumental LRC markers (`[ti:Instrumental]` / `[Instrumental]`) across instrumental tracks and renders an adaptive, audio-driven canvas visualizer with **Bars** (symmetrical 44-band perceptual frequency spectrum with peak ticks) and **Wave** (zero-crossing-triggered oscilloscope spline with harmonic echo and spectral underlay) modes.
 - **Synchronized Podcast Transcripts & Episode Info (`EpisodeInfoPanel.jsx`):** Expands podcast episodes into a 3-tab right panel (**Transcript**, **Episode Info**, **Up Next Queue**) backed by 4 time-synced `.lrc` transcripts in `public/transcripts/`, full-sentence wrapping, click-to-seek, and active-segment highlighting.
 
 ### Audio Visualizer, Scoped Adaptive Theme & Accessibility
-- **Web Audio Canvas Visualizers (`AudioVisualizer.jsx` & `InstrumentalVisualizer.jsx`):** Real-time `AnalyserNode` (`fftSize = 512`) visualization rendered on HTML5 `<canvas>` with **Bars** and **Wave** modes driven directly by live frequency and time-domain audio data, smooth pause settling, Safari/iOS-safe `AudioContext` setup/resumption, and `roundRect` fallback.
+
+- **Web Audio Canvas Visualizers (`AudioVisualizer.jsx` & `InstrumentalVisualizer.jsx`):** Real-time `AnalyserNode` (`fftSize = 512`) visualization rendered on HTML5 `<canvas>` with **Bars** and **Wave** modes driven directly by live frequency and time-domain audio data. Includes smoothed audio analysis, responsive animation handling, smooth pause settling, Safari/iOS-safe `AudioContext` setup and resumption, and `roundRect` fallback.
+- **Live Instrumental Visualization:** Instrumental tracks use an audio-driven visualizer with 44 symmetrical frequency bands, peak indicators, a live waveform ribbon, and audio-reactive energy effects. The animation handles temporary zero-size canvas measurements and reduced-motion preferences.
 - **Expanded-Player-Only Adaptive Theme (`colorTheme.js`):** Extracts dominant and accent hues from the active track's cover art and applies them exclusively to `.expanded-player-overlay` (toggleable in Settings), leaving the global cream/crimson interface unchanged.
 - **Accessible Dialogs & Menus (`useDialogAccessibility.js`):** Portal-mounted overlays with focus trapping, `Escape` dismissal, scroll locking, focus restoration, and background `inert` / `aria-hidden` handling.
 
@@ -58,24 +66,25 @@ SoundWave is a frontend music and podcast streaming web application built with R
 
 ## Tech Stack
 
-| Technology | Version / API | Role |
-| --- | --- | --- |
-| React & React DOM | `^19.3.1` | Component UI & application state |
-| React Router DOM | `^7.18.5` | Client-side SPA routing |
-| Vite | `^8.3.5` | Dev server & production bundler |
-| Phosphor Icons | `@phosphor-icons/react` `^2.1.10` | UI, navigation, and player icons |
-| Modular CSS | Custom CSS variables & stylesheets | Cream/crimson theme & responsive layouts |
-| HTML5 `<audio>` & Web Audio API | `AudioContext`, `AnalyserNode` | Playback, procedural WAV synthesis, and visualizer analysis |
-| HTML5 Canvas 2D | `<canvas>` | Real-time Bars & Wave audio visualization |
-| Media Session API | `navigator.mediaSession` | OS/browser media controls & metadata |
-| Web Storage API | `localStorage` | Browser-local state persistence |
-| ESLint | `^10.13.0` | Static linting & React Hooks checks |
+| Technology                      | Version / API                      | Role                                                        |
+| ------------------------------- | ---------------------------------- | ----------------------------------------------------------- |
+| React & React DOM               | `^19.3.1`                          | Component UI & application state                            |
+| React Router DOM                | `^7.18.5`                          | Client-side SPA routing                                     |
+| Vite                            | `^8.3.5`                           | Dev server & production bundler                             |
+| Phosphor Icons                  | `@phosphor-icons/react` `^2.1.10`  | UI, navigation, and player icons                            |
+| Modular CSS                     | Custom CSS variables & stylesheets | Cream/crimson theme & responsive layouts                    |
+| HTML5 `<audio>` & Web Audio API | `AudioContext`, `AnalyserNode`     | Playback, procedural WAV synthesis, and visualizer analysis |
+| HTML5 Canvas 2D                 | `<canvas>`                         | Real-time Bars & Wave audio visualization                   |
+| Media Session API               | `navigator.mediaSession`           | OS/browser media controls & metadata                        |
+| Web Storage API                 | `localStorage`                     | Browser-local state persistence                             |
+| ESLint                          | `^10.13.0`                         | Static linting & React Hooks checks                         |
 
 ---
 
 ## Installation & Run Commands
 
 ### Prerequisites
+
 - Node.js (v18+ recommended)
 - npm
 
@@ -204,20 +213,20 @@ SoundWave/
 
 Active globally outside text inputs, open context menus, and settings dialogs (press `?` to view inside Settings):
 
-| Shortcut | Action |
-| --- | --- |
-| `Space` | Play / Pause |
-| `Left` / `J` | Seek backward 5s |
-| `Right` / `L` | Seek forward 5s |
-| `Shift + Left` / `Shift + Right` | Previous / Next track |
-| `Up` / `Down` | Volume up / down (5% step) |
-| `M` | Mute / Unmute |
-| `S` | Toggle Shuffle |
-| `R` | Cycle Repeat mode (`off` / `all` / `one`) |
-| `F` | Toggle Expanded Player |
-| `Q` | Toggle Queue drawer |
-| `?` | Open Settings & Shortcuts modal |
-| `Escape` | Close active modal, drawer, or context menu |
+| Shortcut                         | Action                                      |
+| -------------------------------- | ------------------------------------------- |
+| `Space`                          | Play / Pause                                |
+| `Left` / `J`                     | Seek backward 5s                            |
+| `Right` / `L`                    | Seek forward 5s                             |
+| `Shift + Left` / `Shift + Right` | Previous / Next track                       |
+| `Up` / `Down`                    | Volume up / down (5% step)                  |
+| `M`                              | Mute / Unmute                               |
+| `S`                              | Toggle Shuffle                              |
+| `R`                              | Cycle Repeat mode (`off` / `all` / `one`)   |
+| `F`                              | Toggle Expanded Player                      |
+| `Q`                              | Toggle Queue drawer                         |
+| `?`                              | Open Settings & Shortcuts modal             |
+| `Escape`                         | Close active modal, drawer, or context menu |
 
 ---
 
@@ -226,6 +235,7 @@ Active globally outside text inputs, open context menus, and settings dialogs (p
 User state is automatically saved to and restored from browser `localStorage` under the key `soundwave_state_v1` (`src/services/musicService.js` & `src/context/MusicContext.jsx`).
 
 Persisted fields:
+
 - `queueIds`, `currentIndex`, and `currentTime` (playback position in seconds)
 - `volume`, `isMuted`, `shuffle`, `repeatMode`, and `playbackRate`
 - `likedIds` (saved favorites)
@@ -240,8 +250,9 @@ All saved data can be cleared and restored to defaults via **Settings → Reset 
 ## Audio, Lyrics & Podcast Assets
 
 SoundWave includes 15 playable items defined in `src/services/musicService.js`:
+
 - **8 Local Royalty-Free Music MP3s** (`/public/audio/*.mp3`) paired with 8 `.lrc` files (`/public/lyrics/*.lrc`: 1 vocal time-synced track `track-neon-pulse.lrc` and 7 instrumental marker `.lrc` files) by independent creators (`vibemode`, `Alex Morgan`, `Nastelbom`, `sub_clair`, `Loksii`, `StudioKolomna`).
-- **4 Local Podcast Episodes** (`/public/podcasts/*.mp3`) paired with 4 synchronized `.lrc` transcripts (`/public/transcripts/*.lrc`) organized across 2 feeds (*Uploaded Podcasts — Feed A* and *Uploaded Podcasts — Feed B*).
+- **4 Local Podcast Episodes** (`/public/podcasts/*.mp3`) paired with 4 synchronized `.lrc` transcripts (`/public/transcripts/*.lrc`) organized across 2 feeds (_Uploaded Podcasts — Feed A_ and _Uploaded Podcasts — Feed B_).
 - **3 Procedural Synthetic Audio Tracks** (`SoundWave Synth`) generated client-side as WAV blobs via `src/utils/audioSynth.js` for zero-CORS offline playback and Web Audio visualization.
 
 ---
