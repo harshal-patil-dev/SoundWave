@@ -1,0 +1,132 @@
+[00:01.00]Hello, my name's Paul Klenerman. I'm a professor at Oxford, and I'm the host of this podcast on immunology called To Immunity and Beyond.
+[00:08.50]So this is just to say that what we're putting forward with the podcast is a scientific discussion, and it's really just for information,
+[00:16.50]and it isn't in any way medical advice.
+[00:19.50]So if it's medical advice you're after, please go and talk to your doctor or some other medical professional.
+[00:25.20]Meanwhile, enjoy the podcast.
+[00:42.00]Great. Well, welcome to another edition of To Immunity and Beyond.
+[00:47.50]And today I'm talking to Rufus Daw, who's a senior bioinformatician at Manchester, but most importantly, part of the MRC CoRE in Exposure Immunology, otherwise known as MOXIE,
+[01:02.50]which is a very important new initiative between Manchester and Oxford.
+[01:08.00]So welcome, Rufus.
+[01:10.00]Thanks very much. Thanks for having me on.
+[01:12.50]So great. So you've got a very nice post as part of this MRC CoRE, which is really kind of a very big initiative.
+[01:21.00]But perhaps you could explain a little bit first about your background and what sort of things you've been doing or what led up to this. That would be great for everybody to hear.
+[01:31.20]Yeah, sure. I mean, to really start off with, my PhD was actually in immunology, so I was a wet lab scientist for quite a long time.
+[01:41.50]But then I've always been sort of interested in data science, and my role started to transition more into sort of bioinformatics and data science.
+[01:52.50]I got involved with a very large consortium called the Stroke IMPaCT consortium between Manchester and Stanford, and that's really where I started like getting my teeth into real data science,
+[02:04.50]using sort of big flow cytometry data sets to sort of understand cognitive outcomes in stroke, and that project finished, and now here I am working for the MRC CoRE.
+[02:17.50]Great. And what's the sort of general area—I mean, if you can describe it broadly—what is the role, essentially?
+[02:25.80]Yeah, so as part of the MRC CoRE, the role is primarily a sort of additive one to the laboratory research that's happening within the CoRE,
+[02:39.20]but then similarly, we're using kind of new, nascent AI machine learning techniques to do digital twins, digital cells type techniques,
+[02:53.20]and then also building what we like to call foundation models, which are these big AI models that can be used to predict loads of different things,
+[03:02.50]but the big one is kind of like single-cell RNA sequencing data.
+[03:06.50]Yeah, well, that takes us straight on to your paper. So that's this paper called CellTypeAI, which is essentially a pipeline for using AI in single-cell kind of approaches.
+[03:18.80]So perhaps you could just give us a flavor of what you were trying to do with the paper and why you chose that approach.
+[03:26.80]Yeah, absolutely. I mean, so as many bioinformaticians kind of know, the hardest bit is annotating cells, like identifying what cells are what in your UMAP.
+[03:40.00]And often, you know, right now the best or the gold standard is when a human would annotate it, so you'll get like a list of genes that are upregulated or differentially expressed in a cluster,
+[03:50.20]and then you'll talk with immunologists or, you know, domain experts, and you'll kind of come to a conclusion as to what cell type is present within your data set.
+[04:00.20]The problem is that these data sets are getting really big now. You know, everything's a lot cheaper, we can really push the envelope when it comes to the size of these data sets,
+[04:11.50]so it becomes quite a complicated task. You know, maybe five years ago, we were looking at, I don't know, 9,000 cells, and that was kind of easy, you know, there wasn't too much complexity there,
+[04:24.20]but now we're looking at huge atlas-sized data sets of 200,000 cells, 300,000 cells upwards, right? And that becomes a really difficult problem for someone to annotate by themselves or even in a group.
+[04:38.50]So the idea here is basically: take the human aspect out of it and use an LLM to do the prediction for you, and it ends up being nearly as accurate and much quicker, basically.
+[04:55.00]Great. So that was a very nice nutshell. I mean, everybody who does any single cell will have come across this, and sometimes you get these annotations which seem not to get the best out of the data to me,
+[05:09.00]whereas you've got like such rich data and then you'll just say, "Oh, it's a CD8 memory cell" or something like that.
+[05:14.20]Yeah.
+[05:15.20]So I guess there's a lot to be gained as well as the accuracy bit, as you describe.
+[05:20.00]And I guess one issue to overcome is, as you sort of say in the paper, you don't want to just ship this all off to ChatGPT or one of these other ones on the cloud.
+[05:30.20]So what was your approach then to kind of keep it all in-house?
+[05:35.00]Yeah, it's kind of a tricky one, isn't it? You know, when we're dealing with sort of sensitive data sets, we're not really in a position where we want to send even something that's reminiscent of those data sets to cloud-based AI providers like ChatGPT or Gemini, Claude, etc.,
+[05:54.50]because at the end of the day, we don't really know where that data is going and what's being done with that data.
+[06:02.00]So there is a kind of contingent, I guess you would call it, of local large language models, or local AI, that is kind of been around since AI has been around,
+[06:16.80]but certainly hasn't had the same sort of—hasn't been as famous as perhaps your ChatGPTs.
+[06:23.80]And so what we did is we essentially leveraged these AIs that can be run on your laptop or perhaps your high-powered computer, and used them to do the inference, so the sort of guessing, rather than sending this off to ChatGPT.
+[06:42.00]Okay. And you've got a bunch of them. It sounded like there was a sort of overarching system for using them, and then you could plug in different ones of different scales.
+[06:53.00]And how do they compare really to something that people are more familiar with, like ChatGPT or Claude or things?
+[06:59.50]Yeah, so the scale really is in how big they are, how many—we call it parameters—that they have, and the bigger the parameters, the kind of harder it is to run.
+[07:11.00]So these ChatGPTs, etc., they'll have really massive, like on the trillion scale of parameters, whereas usually when you're running it on your laptop, it's in the low billions.
+[07:22.00]But when we did our comparisons essentially between these different sort of tiers, these different levels, we were basically able to get an accuracy output that was as good as or better than Google's Gemini.
+[07:36.20]So that is to say, with the right computational power locally, you can get the same output as if you gave it to Google Gemini.
+[07:47.00]Okay, well, that's very encouraging. And there was something in the technical side which sounded important, but I didn't really—I might not be the only one—
+[07:56.80]but it was retrieval-augmented generation, or RAG. You said that was very important. Could you explain to me and anybody else listening what that means?
+[08:07.00]Yeah, of course. So I guess how people often kind of interact with an LLM like ChatGPT or whatever, they'll type in just the question they want to ask.
+[08:18.00]But the way that LLMs are kind of moving is that we'll have this particular question, and then we'll have additional information that's relevant to it, and this is what RAG essentially is.
+[08:30.00]So it's basically a mechanism that inserts important, relevant information that can be associated to the answer to your question, basically.
+[08:42.20]So in this instance, it's markers that delineate a cell type.
+[08:48.00]In many other instances, it can be any sort of example, right? So, you know, you could ask a question about football teams and the RAG input would be a list of all Premier League football teams, right?
+[08:58.20]It's just this additional context, this additional information to help have a more accurate, more reliable answer.
+[09:07.80]Okay, so you're basically giving it a bit of a framework to work on, and I guess in many ways there are some bits of this sort of annotation which are actually, you know, fairly easy because they always come out a bit the same; it's just these more complicated subsets, I suppose.
+[09:26.80]So you're giving it somewhat a head start. Okay, that makes sense.
+[09:33.00]Right. So you set the thing up, you had this idea that you could use AI and you could use these local models, and then you tested it.
+[09:40.20]Perhaps you could explain how you did that and what the findings were with that.
+[09:45.00]Yeah, it's funny actually, the testing took about 10 times as long as building the thing.
+[09:51.00]But essentially what we did was we took known data sets, so ones that had been previously published, and then similarly we took a data set that we had generated in-house,
+[10:05.00]and we assessed the kind of conventional methods of cell type annotation that exist in the literature, and then brought in CellTypeAI and compared it to those conventional methods.
+[10:18.00]And then, of course, comparing it to things like Gemini as well to kind of assess cloud-based AI, whether it's, you know, equally as good, etc.
+[10:28.50]And so, you know, really we saw across the board of tissue types—we limited it to humans just because of the sort of scope of the work—
+[10:39.20]but to humans and the tissue types therein, we were able to essentially see that, yeah, we have pretty much comparable, or in most cases to be honest, compared to the conventional annotation methods, better annotation accuracy compared to human annotation.
+[10:55.50]It was slightly tricky because often in like machine learning and AI we'll do accuracy metrics, and these are matching accuracy metrics.
+[11:09.00]So, you know, did the machine learning pipeline, did the AI give you the answer A when the answer should be A?
+[11:18.50]That's sort of an accuracy metric, right? So that would obviously give 100% accuracy—like that would be accurate, that would match, right?
+[11:26.20]But the problem with LLMs is there's this degree of sort of ambiguity or sort of this degree of proportion where you can have the same answer that's biologically relevant, but it won't be exactly the same word.
+[11:45.00]So an example of this would be a tissue-resident macrophage in the liver versus a Kupffer cell, right? Essentially they're the same thing, essentially the same annotation, but the words are different.
+[11:57.00]So we had to change this sort of accuracy metric slightly in order to be able to properly or fairly perform this accuracy metric.
+[12:06.80]So we had an additional testing metric basically that enabled us to basically match biologically relevant labeling as opposed to accuracy matching labeling, if that makes sense.
+[12:22.20]Yes, I think so. And does that mean if you put the same data in twice, it might one time give you Kupffer cell and one time tissue-resident macrophage?
+[12:32.00]Yeah, so there's always going to be this degree of possibility or this range of possibility, but there are methods in which you can circumvent that, and they're actually baked into CellTypeAI.
+[12:45.20]So there's this thing called ensemble prompting where it's quite simple: you just send multiple prompts of the same question and then you take the mode response from that,
+[12:55.00]and so that's baked into CellTypeAI, and you generally see a slightly better annotation accuracy when that's implemented.
+[13:04.20]Good. And I guess this is a sort of—not a great question, but just to get it out there—because we get hallucination all the time with the classical models.
+[13:15.00]Does this hallucinate at all, or is it—it won't make things up for you?
+[13:19.20]So when I first started building it, the big problem was hallucination, but there are ways that you can avoid hallucination via prompt engineering,
+[13:30.20]which is the process of basically tailoring the prompt that you give the LLM to give you the response that you need.
+[13:38.00]So you can actually go into the source code and see how it's engineered and see the way in which we've done it, but we've made it very deterministic essentially, so that there is very little hallucination.
+[13:52.00]Now, of course, sometimes hallucination does occur, but in those instances, ensemble prompting should save the day.
+[13:58.00]Okay, because it'll just essentially take the aggregate of a number of tries. Yeah.
+[14:02.20]Yeah.
+[14:03.20]And did you get any pushback at all on this? I mean, obviously there's great concern over the use of AI in science and how it's regulated and proper and improper use of it.
+[14:15.50]So how did you kind of deal with that kind of issue?
+[14:20.00]I didn't get any pushback on it. I think just because it's a tooling system, it's quite sort of limited in its reach.
+[14:28.00]Similarly, we didn't have any sort of pushback from the sort of cloud AI-based area of concern because everything's being kept local.
+[14:39.00]I think the only major concern was reproducibility, and we just essentially had to code in methods to enable it to be reproducible.
+[14:51.00]Great. And so it's on bioRxiv. We'll put the link on for anybody who wants to read it, and how do people then use it? What's the kind of process for accessing it?
+[15:03.50]Yeah, super simple. So if you know what this means, it's pip installable, so it's on PyPI.
+[15:11.80]So you just type in, in your command line, "pip install celltypeai", and then there's documentation to show you how to use it, but it's what we call a one-liner, so it's not a complicated program to get going, basically.
+[15:26.00]And then do you have a choice of which of the models that you would use on your local computer or installation, basically? Okay. So people can make choices.
+[15:35.50]Yeah, absolutely. Yeah, so it's kind of enveloped around this service called Ollama, which is a library of open-source LLMs,
+[15:48.50]so you can use anything in the library of Ollama, which is constantly being updated as well.
+[15:54.50]So we kind of expect actually the accuracy metrics to get better over time as these models progress in sort of complexity and capability.
+[16:04.00]Great. And have people started to use it already? Have you got...
+[16:09.80]I think maybe when the bioinformatics paper comes out. For now, we've got like a couple of stars, but it's sort of slow going. The paper's had a lot of reads though, so that's good.
+[16:20.80]Yeah, well, maybe if people are listening to the podcast, it'll spread the word.
+[16:25.80]Yeah.
+[16:27.00]So it seems like a very cool approach just to kind of blend the two things together where we've got essentially a traffic jam of data coming through that we don't always deal with very well,
+[16:37.80]and bring in the AI to kind of, as carefully as you can, help us through that logjam.
+[16:45.00]Can you see where you're moving on to next with it? Because there could be lots of further downstream uses. I'm sure you've got lots of ideas.
+[16:52.80]Yeah, so I've had a lot of people come up to me and ask to implement it into spatial sequencing, to implement it into spectral flow cytometry as well.
+[17:05.00]Now that panels are getting much larger with spectral flow cytometry, this is sort of a technique that can also be integrated.
+[17:12.50]So yeah, there's these sort of additional omic avenues that people are interested in me kind of expanding into.
+[17:19.80]Yeah, that sounds very sensible. Again, similar problems, and yeah, the spatial stuff is just going to explode anyway, so I imagine it'll be really...
+[17:29.80]Do you have to develop a separate tool for that, or could you use more or less the same kind of structure?
+[17:35.20]Yeah, it pretty much stays the same, I think just maybe a new module, a couple of tweaks here and there, but not too much work.
+[17:44.00]Oh, you make it all sound so kind of straightforward. I mean, a lot of the time people talk about these large language models as if nobody could ever understand it and it's kind of mysterious,
+[17:54.00]but you've made the transition from a wet lab scientist to a bioinformatician, and I've seen that happen a few times; it's an incredibly valuable role,
+[18:05.20]but for those of us who are still kind of a bit Stone Age, how far into this can we get without having to kind of commit enormous amounts of time to retrain ourselves?
+[18:16.50]Yeah, it's interesting. I've had a few discussions about this lately, and I think I don't necessarily think people need to retrain,
+[18:27.80]but like a basic understanding of the principles is really helpful because the direction in which AI integration into the laboratory is going, most likely,
+[18:39.80]is this kind of what we call human-in-the-loop system, where you'll have multiple AI agents doing kind of technical data management or data processing stuff,
+[18:51.00]and then you'll have an overseer, or someone who knows the biology, who knows the immunology, kind of ensuring that those processes are doing reasonable things.
+[19:01.00]So I don't think people have to retrain, but I think an understanding of kind of the bare bones of how it works—so essentially it's a prediction model in many cases—
+[19:11.50]is helpful in being able to kind of recognize why something's gone wrong when using these tools.
+[19:19.20]But really in terms of like picking up and integrating it into your workflows, it's getting easier and easier just to do it without any sort of technical expertise.
+[19:29.80]There's a kind of term called no-code, which is becoming more and more popular, where people essentially are implementing these AIs to do different things for them,
+[19:40.00]and they don't have to have any Python or R knowledge or C++ knowledge at all.
+[19:45.00]They just ask sort of normal language questions: "Can you do this for me?" and the AIs will go away and do that for you.
+[19:53.80]Okay, so yeah, I've heard that. But the way you describe it, you've carefully, for example, incorporated this ensemble set to kind of minimize hallucination,
+[20:06.20]so you still need to be really careful, I suppose, even if it can do a lot.
+[20:11.80]Mhm.
+[20:13.20]But as you describe that, it sounds like you should either write a kind of the manual or, you know, some kind of training seminar for the rest of us to just get us a little bit more confident in this area.
+[20:29.00]I mean, probably like a lot of things, once you get started, it actually becomes much easier.
+[20:34.00]Yeah, oh, we just did a workshop actually, so there are links on YouTube now of a talk I did just kind of introducing wet lab scientists to AI techniques. So maybe send you that link if that's helpful.
+[20:46.00]Fantastic, we'll attach it to the podcast. Even better, you've done it already, so that's actually amazing.
+[20:51.00]Okay, well, it's been a pleasure talking to you, and I'm so excited you're part of the MRC CoRE / MOXIE team.
+[20:59.50]That's great. I'm sure there'll be plenty of questions and lots for you to do, so thank you very much.
+[21:04.00]Yeah, thanks for having me on. It's been great.

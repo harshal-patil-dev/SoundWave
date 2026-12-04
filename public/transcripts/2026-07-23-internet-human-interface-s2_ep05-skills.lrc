@@ -1,0 +1,256 @@
+[00:04.00]Hello and welcome to The Human Interface, brought to you by the Oxford Internet Institute at the University of Oxford.
+[00:11.00]This is a podcast about how developments in technology impact our work and life, as told through the research and insights of a brilliant roster of experts and industry practitioners from the university and beyond.
+[00:23.00]I'm your host, Veena McCool.
+[00:25.80]AI is reshaping every sector of the economy, but what does this mean for today's workforce and the skills they need to bring into their careers?
+[00:33.50]In this episode, we explore what actually matters in today's job market: which AI skills matter, how to think about acquiring them,
+[00:40.00]and where institutions and governments can lead the charge in shaping how AI fits in the future of work.
+[00:46.20]Dr. Fabian Stephany is a lecturer and researcher at the Oxford Internet Institute, and author of the forthcoming book Skilled,
+[00:53.80]which argues that today's biggest labor market challenges can be understood through the lens of skills, and that the skills gap has knock-on effects on wages, employment, and economic mobility.
+[01:05.00]Prateek Sibal specializes in digital transformation in the communication and information sector at UNESCO,
+[01:11.50]and can offer an insight into what AI upskilling looks like inside public institutions.
+[01:16.20]Fabian and Prateek, welcome to the show.
+[01:18.50]Thanks. Thanks for having me.
+[01:19.80]Thanks. Thanks, Veena.
+[01:21.50]So to get started, we know AI is thought to lead to more productivity, but what does this actually mean for workers, and what skills are they expected to bring into the workplaces of today?
+[01:32.00]Fabian, let's start with you.
+[01:34.00]So first of all, it's important to say there's no one-size-fits-all approach to this, so it's hard to say like, "Okay, for all workers on the labor market, I give the same recommendation."
+[01:42.50]But there are some aspects that emerge from our research recently here at the OII, and let me focus, in the interest of time, on two of them.
+[01:51.50]One is the skills centered around artificial intelligence, and when I say this, I want to explicitly stress this is not only technical skills.
+[02:01.00]So I'm not necessarily talking about, you know, how to develop AI, being a machine learning engineer,
+[02:06.20]but when I say AI skills, I also mean skills as a person in sales, in marketing, in research, in admin, that allow you to facilitate your work, whatever you're doing, and integrate technology into this.
+[02:18.00]And the other stream, what we see—maybe surprisingly to people, but if you think about it, it's not such a big surprise—is so-called complementary skills.
+[02:26.00]So those are skills where the technology is not great at compared to a human being, which would be, for example, team management or ethical judgment.
+[02:35.00]And we see that the more AI is entering certain industries and occupations, the more we see that these skills are being not only more demanded, but also more rewarded.
+[02:44.00]So those would be at least two groups of skills that I think are safe to recommend to, I guess, almost everybody.
+[02:49.50]And I think even before we go into what is the impact on workers, the debate around productivity improvements with the use of AI is not settled.
+[02:58.50]There's a lot of evidence which still needs to be developed to say actually there is a productivity improvement in the economy,
+[03:06.50]and the question that we need to ask is: what amount of that improvement in productivity is also translating into improved wages for workers?
+[03:16.00]So I think these are some broader questions that first we need to ask.
+[03:20.00]And then specifically to the workers, I think there is a lot of discussion around cognitive atrophy,
+[03:27.50]which we need to take care about because we are talking about medium to long-term well-being of workers.
+[03:33.50]So there is a lot of push around efficiency and "use AI tools for your workplace", but then if you are not thinking about worker well-being, this is not good for societies. We need to focus on that.
+[03:44.50]The second thing is also I feel that over a period of time, because everything is so much easier to do with AI, we are not thinking so much about what is priority.
+[03:54.80]So that's this double whammy where workers are being asked to do more and more, and people are saying, "Ah, yes, but just use GenAI and you should be able to do this in like 10 minutes."
+[04:04.20]But then is it really important for the company, but also for the worker? These are some of the questions that we need to, I think, reflect more deeply upon when we are talking about workers, yeah.
+[04:14.20]Yeah, and if I may just jump in on this because it's really fascinating: there's something that comes up again and again in economic history, which is called so-called Jevons paradox,
+[04:24.00]which essentially just says like we have the means to be more efficient in doing things, and you could think that in the case of AI, for example, that would lead us to having more free time.
+[04:34.00]But it seems to be currently that the opposite might be the case, right?
+[04:38.20]It's like these tools are readily available, and without guidance—and that's what I really like what you said, Prateek—without guidance, people just throw these tools at everything,
+[04:47.50]and that might lead to the contrary: people feeling that they are busier than before, because they now get things done probably, arguably faster and maybe at higher quality,
+[04:58.00]but they're also in certain circumstances being demanded for just doing more.
+[05:02.00]So it's not necessarily the case that AI is going to improve well-being in the sense that, "Oh, I'll get my things done quicker and at a similar or maybe higher quality, and I have more leisure time afterwards."
+[05:12.00]Absolutely, and that's a bit in the history of automation: like more and more we start using digital technologies, life becomes easier for sure, but then it is not freeing us time.
+[05:22.00]So now you go to the supermarket and do your own checkout, or you do your own check-in for the flights or the hotels.
+[05:29.50]This is more work which is easier to do, so it gets piled on to you, which was supposed to be part of someone's job before.
+[05:37.20]So I'm not saying this is bad or good, but I think we just need to be conscious of where we are heading and what do we want, and then decide consciously: "Yes, this is the future we are okay with."
+[05:46.80]Absolutely.
+[05:48.50]And, you know, there's been so much in the news recently about the impact of AI skills and what that has done for things like the graduate job market,
+[05:56.00]or how that has kind of concentrated the number of tasks that any given person does, as you said, Fabian, in their roles. What does that mean for actual vacancies?
+[06:05.50]So I guess if I was a job seeker and, you know, I wanted to increase my chances of finding work perhaps, what options do I have and where should I really be focusing?
+[06:14.20]There are two things that are emerging right now in the research that we see particularly around entrance jobs, like entry jobs, people graduating and trying to find their first footing, their first job on the labor market.
+[06:25.20]One is—and there's been a widely cited paper by colleagues at Stanford around Erik Brynjolfsson—where they looked at how entry-level jobs, the demand for entry-level jobs has been apparently declined.
+[06:37.00]They try to causally relate this to AI, which—there are certain caveats around this study, but let's assume that AI plays a certain role in this,
+[06:44.80]because there is an economic incentive for firms, particularly when it comes to entry-level jobs, to say, "Okay, we might want to automate away some of these jobs,"
+[06:52.20]because the tasks that entry-level people—if we all think about the first jobs that we had or the first internships that we had—those are relatively confined, commoditized, you know, clearly described tasks,
+[07:02.00]and we know that AI is really good at these commoditized, neatly defined tasks.
+[07:06.50]But in the long run, it might ultimately backfire, right? Because the junior people of today are the mid-level management and the senior management people in five to ten years,
+[07:15.50]so I'd be cautious when it comes to saying like, "Okay, you can automate away these roles," for various reasons.
+[07:21.20]The other thing that we see in research where we are, I guess, at the forefront of this at the OII with our latest study,
+[07:28.00]is that we do see that the prospects of finding a job are significantly higher for people who have AI skills,
+[07:34.20]where we—to keep things short—we ran an experiment with recruiters around the question of like, "Who would you invite to an interview?" from the UK, Germany, and the US.
+[07:41.50]And essentially what we see is that if people have AI skills on their CV—and particularly if they have a certificate on AI skills, I hope we can talk about this maybe later in this episode—
+[07:51.00]we see that the chances of being invited to the interview are significantly higher.
+[07:55.00]And the most interesting thing for me as an author of this study is that this is also apparently compensating disadvantages of age or lower levels of formal education,
+[08:03.00]where people sometimes even have higher chances than their higher-educated counterpart or their younger counterpart in this kind of experiment.
+[08:10.50]And actually at UNESCO, we are looking at this from the public sector side of things, and we are trying to understand how are jobs changing in the public sector,
+[08:18.50]what are the new skills you need in the public sector to first govern AI and manage digital transformation more generally.
+[08:26.50]And here we are seeing the emergence of a new kind of a profile. So you don't necessarily need to be a technical expert on AI,
+[08:35.00]but what you need probably is a combination of skills: some bit of technical knowledge, so if you are procuring an AI system,
+[08:42.50]you at least know to ask the vendor what is the accuracy of the AI system that you want.
+[08:48.50]Then you also need to think about service design and delivery: so how do you integrate AI in the whole public-centered service that you are developing, or even an internal service?
+[08:58.00]A lot of times this aspect of the users is totally missed out, and this leads to basically public services being developed and never used, or it's a real pain to use them.
+[09:08.50]And the third aspect that we are seeing in terms of skills is around AI governance. So are you able to do an ethical impact assessment of an AI tool or not?
+[09:17.20]There are numerous examples where governments have used AI tools—I think there was a municipality in Norway somewhere which decided to close schools because they used a GenAI tool which hallucinated and provided fictitious evidence.
+[09:33.00]So there are serious repercussions of using AI in the public sector, so you need to prepare your managers with the right kind of governance skill for this technology.
+[09:42.80]So if you have people who have these three aspects—the technical, service design, governance skills—I think they would be better managers in the public sector, and your quality of services would also improve.
+[09:55.00]So this is a trend that we are seeing in some of the research that we are doing at UNESCO.
+[09:59.00]Yeah, tell me more about this topic of microcredentials.
+[10:02.00]It seems to be an interesting and relatively accessible, short-term way that people can get upskilled in an industry that's moving very quickly,
+[10:10.20]and that they may not necessarily have the resources or bandwidth to necessarily pursue a larger, more traditional academic degree.
+[10:18.20]I mean, for us again, the entry point was for the public sector, because we realized that working on AI governance since the past few years,
+[10:26.50]governments are being asked to do more and more: do better procurement, manage and govern AI systems, develop AI tools.
+[10:34.20]But at the end of the day, it's civil servants who are supposed to do this job, but they are not supported to actually acquire those skills, but are being asked to do more and more.
+[10:43.20]So we worked actually with the Saïd Business School here at the University of Oxford to develop a massive open online course on AI and digital transformation for government.
+[10:51.50]And the idea here was to take some of these competencies that I talked about and turn them into practical tasks that people can do using AI.
+[11:01.00]So if you are a communications person in government, how can you use AI to simplify a notice that you're going to publish in a newspaper?
+[11:08.50]Instead of saying, "You are hereby informed" and so on, how to make it more kind of interactive and easier for people to engage with government?
+[11:17.20]There are numerous, numerous tasks like this that we try to simplify across the work cycle of a government official through this course.
+[11:25.80]And there, I mean, the uptake has been really encouraging. We have, as we speak, since about the past four months, we have 30,000 civil servants from 192 countries who are taking this course.
+[11:38.00]And we have demand from more governments saying, "I want to make this course available in Hungarian, or in Khmer, or in Ukrainian,"
+[11:46.20]because they really see the value of this 12-hour-long learning program, and how it really is designed for this specific audience and it changes the way they do their work.
+[11:57.00]And if I hear you say 12 hours, you know, you might think, like, if you're listening to this, you might think, like, "Okay, 12 hours—how are 12 hours ever going to change my job prospects,
+[12:04.20]or the things that I learn about artificial intelligence or how to improve my job with AI?"
+[12:08.20]I think actually this makes a tremendous difference. I mean, looking at the study that I mentioned earlier,
+[12:14.20]we see the real differences in terms of, you know, whether AI skills boost your chances of being invited to an interview—they often kick in when people have certain certificates.
+[12:24.00]And from an economist's point of view, it's pretty clear: it's kind of signaling theory, particularly for the cases where we had these disadvantages designed.
+[12:32.20]So we had candidates that had a master's degree competing against candidates who did not have a master's degree.
+[12:37.50]And of course, if we didn't change anything about the scenario, we see that the people with a master's degree have on average always the higher chances of being invited,
+[12:44.00]because a master's degree sends a signal, you know, people learned something at university, they have a credential for the skills that they acquired.
+[12:52.00]Once we add AI skills for the people who are disadvantaged in this sense, who do not have the master's degree, it lifts—it changes the odds in their favor slightly.
+[13:02.00]But once we add a certificate—and that could be one of these courses, you know, 12 hours, you said 12 hours, right, 12 hours, maybe also slightly longer, a week or two weeks—
+[13:11.00]they're not only at the same level, they are in some cases even at a higher level of chances of being invited to the interview.
+[13:17.20]And that's pretty clear, you know: they lacked the signal, the formal signal previously; they now have a formal signal for AI skills, and then the tide shifts.
+[13:25.20]And I think just beyond the AI aspect, it also signals curiosity, openness to learn and challenge yourself, which a lot of people in the workplace are looking for,
+[13:34.20]because technology changes quite rapidly, and people want a workforce that is committed to learning and growth.
+[13:41.00]And not everyone can go back and do a master's every few years, so microcredentials are a great way for people to upskill and signal that to the market.
+[13:50.00]And also the question is like, is a master's degree the right kind of vehicle to do that, right?
+[13:55.00]Because if you think about a master's degree, a one-year master's degree—if I think about our students, of course they get great technical knowledge in our master's program at the OII,
+[14:03.20]but it's very time-intensive because they are building networks, they're meeting people, you know, it's a life experience.
+[14:10.00]While for some of the things that you describe, it's more relevant probably to have these technical skills, right—to know what AI can do and know about the limitations of this technology.
+[14:19.50]And I think this is something that can very efficiently be delivered in the course of, for example, a day-long or a week-long or maybe month-long class, yeah.
+[14:29.50]So far this conversation is making me think about where the onus lies here.
+[14:33.50]Is it on me as an employee or a professional to kind of, as you say, signal to the market by enrolling myself in a course like this,
+[14:42.50]or is it actually someone else who's responsible for closing this skills gap at work?
+[14:47.20]I'm curious what you think about that, you know: is it down to the individual, is it down to employers, governments in your case, Prateek?
+[14:54.50]So I think individuals have a role to play to upskill, but at the same time institutions need to create that enabling space.
+[15:02.00]When you're talking about technology adoption, let me take the example of the judiciary.
+[15:06.20]We work with them quite a bit, and we did a survey where we asked them, "How are you using AI?"
+[15:11.80]We have a network of 36,000 judicial actors around the world, and they came back—about 44% of them said that they are using AI on a daily basis,
+[15:21.50]some for search, some for legal drafting, and so on—but only 9% had received any kind of institutional guidance or training to actually do so.
+[15:31.00]And then there are a lot of cases where you have, for instance, in Colombia, a judge used ChatGPT to decide whether a child should get disability benefits or not.
+[15:41.00]What this does—this lack of institutional guidance—is that you have a certain set of people who are under extreme work pressure,
+[15:48.00]and they want to use AI in what we're calling "shadow AI use", even if it's not authorized, to get the job done.
+[15:54.20]And then there are at the other end people who are totally scared because there is no guidance, and they don't want to touch an AI system.
+[16:01.20]In both cases, the institution loses. In the former, you lose because, well, you could actually make a lot of mistakes, and trust in, for instance, the judiciary would decline if a judge is doing that.
+[16:12.80]In the latter, there are some opportunities of using AI to make your life easier as a judge; you are probably not using it.
+[16:19.50]So here the institutions need to step in and provide guidance on how to use AI.
+[16:24.80]But even beyond that, I think institutions have a key role—to stay with my example of the judiciary,
+[16:31.20]a judge is not going to sit and do an algorithmic impact assessment or an ethical impact assessment on an AI tool.
+[16:38.00]You as an institution need to have the resources and the department or whatever people to actually do that,
+[16:44.20]and then the judge is supported and saying, "Okay, I can use this tool, and this is authorized by my institution," and so on.
+[16:52.20]So I think it's a two-way space where the individuals have a role, but institutions have a mega role to play, which is often not very clearly thought about in institutions.
+[17:03.20]Yeah, and I fully agree with this. If you think about it—maybe that's a good point to advertise the book a little bit that I wrote—
+[17:11.00]but frankly speaking, if you zoom out a little bit, we talk about AI here, and the labor market mismatch in terms of the skills that are being required or increasingly required on the labor market
+[17:20.80]and the skills that people have is already big when we only speak about this aspect.
+[17:24.20]But this is just one of multiple changes that we're seeing on the labor market. To add a few more, it would be greening of the economy—you know, we need more solar panels, we need more refurbished homes—
+[17:34.00]retiring baby boomers—there are tens of thousands of baby boomers retiring every week in the UK or in the United States, for example—
+[17:40.80]and this changes the labor market composition tremendously and widens the skill gap even more.
+[17:45.20]And if you look at these numbers, you immediately realize it cannot be only on the individual or only on the institutions;
+[17:52.20]everybody has to play a role if we want to manage this probably biggest challenge—at least from my point of view, biggest economic challenge that we have right now in front of us—
+[18:02.00]from the individual, over to schools, to universities, to governmental institutions. And I think the case that you made here with the judiciary is a really strong one, yeah.
+[18:11.20]And I think beyond just talking about specific technology, we often forget in digital transformation that there's the transformation aspect of things,
+[18:19.80]which requires a cultural change in institutions; you need a strong level of leadership support.
+[18:26.00]And we did a study where we saw that about 51% of Chief Information Officers in government said,
+[18:33.00]"Well, we are actually blocked because the decision-making processes are so siloed, and one department is doing something and the other is doing something else, and there's absolutely no coordination."
+[18:43.20]These are really institutional problems which technology is not going to come and fix. Maybe you can be helped with better communication tools,
+[18:52.20]but you need to think deeply about the design of these institutions and how they organize workflow and processes.
+[18:59.20]Without that, going back to the first point, you will have a lot of AI use, but it will probably not lead to productivity improvement,
+[19:08.50]because it is for low-hanging things where you're maybe doing a spell check or correcting the text, but not really for a wholesale reorganization of tasks to free up more time also.
+[19:19.50]Or it might lead to improvement for some people, but there might be a majority even of people that are left behind,
+[19:25.00]because these institutional changes also require kind of a change of a mindset, you know: "Is learning something that I aspire to throughout my life?"
+[19:33.20]Right, there are still many people on the labor market who've grown up in a time where you had the so-called front-loading in learning:
+[19:38.20]you go to school, go to university, you finish with a degree eventually at, I don't know, the age of in your mid-20s,
+[19:44.00]and then you stick with the same job or maybe even the same company for the rest of your career, and there's relatively little learning going on.
+[19:50.50]And I think if you look at this with a sober perspective, it's clear to all of us that those times are over, right?
+[19:56.80]Absolutely, and here we see that the incentive structure is a key space to think about in the public sector,
+[20:03.50]because it's exactly this mindset that, "Okay, I am now a civil servant, I have this job for life; what do I do?"
+[20:10.50]You are not really motivated to invest in upskilling. You have a lot of supply-side interventions—you have courses, trainings available—but why do you do it?
+[20:21.00]So I think governments are now also thinking about how to incentivize people: whether in some places it's about creating digital units
+[20:28.50]and then picking up within government people who have a certain set of digital skills, AI literacy, to kind of join those units.
+[20:37.50]It is again a signal, and for that you need to think of the incentive structure in government and the competency frameworks that they have in government,
+[20:45.20]which need to be updated to reflect what changes AI or digital transformation afford in our civil services.
+[20:54.50]Okay, so what I gather there is it takes both sides.
+[20:58.00]It takes, yes, the willingness and the appetite to reshape one's own skills landscape as an employee, maybe some incentives in place,
+[21:06.00]but it also takes an institution setting the tone from the top down and, in some cases, leading the way.
+[21:12.20]And I'm curious, if we kind of move to practical advice here, like how do employers or institutions set the tone for this type of AI transformation and lead the way for their people?
+[21:22.50]I mean, there are numerous examples here. First is really to understand from the people what are the tasks and the processes that they are involved in.
+[21:31.20]Oftentimes we've seen that there is a brilliant idea in the IT department, or some vendors are pushing a particular tool and say,
+[21:39.20]"Ah, okay, this is an imagined need that our people have," and then that tool is pushed in the organization.
+[21:47.00]But the people who are actually working, they realize that, okay, they first have to now migrate to a totally different tool that probably they did not need, or it does not fully meet their expectations.
+[21:58.50]So first part of any kind of digital transformation journey in, for instance, the public sector—anywhere else actually—is to go to and talk to the people that you're working with and ask them:
+[22:08.50]"What are your needs? What are your pain points?" I would even rely on some design thinking approaches in this: say, "What are the pain points when you are interacting with XYZ service or product? How do you feel?"
+[22:21.00]Because that's the phase where you're doing the discovery and trying to find ideas and problems. This is not even like finding the solution.
+[22:29.50]A lot of times we're just so fixated on "I have the solution", but maybe that's not the problem that you wanted to solve in the first place.
+[22:37.80]So really first go and do that. Once you do that, then you start, after this discovery phase, slowly defining what is the problem.
+[22:47.20]And then you potentially build solutions, and this would in some cases look like: "Maybe I've understood the problems and I need an AI strategy for my organization,"
+[22:56.20]link it with the different aspects of HR, upskilling, and so on for the people, and then maybe you have some semblance of a digital transformation plan in place, yeah.
+[23:08.50]Yeah, I think if I think about this question, I probably think about two things: one is skills and one is technology.
+[23:13.80]And you could look at this from having a pessimistic point of view and say like there is increasing inequality in the world because there are some actors who very well understood—already understood,
+[23:23.20]with the example of AI—to navigate around these two poles of skills and technology.
+[23:28.00]Many big tech companies do, because they've built these tools in-house and they know both how to integrate the technology efficiently along all of these things that you said, Prateek, into the workflows,
+[23:39.00]and they also understood how to keep their workforce afloat when it comes to skills.
+[23:44.00]I don't want to take this pessimistic point of view; I'd rather like to see this as an opportunity, because this shows us there are best practices that work, right?
+[23:51.50]Both on a company level, also on a government level—there are governments, usually, you know, the typical digital leaders like Estonia, for example,
+[23:58.50]that managed to move ahead with regard to both technology and skills.
+[24:04.00]And I think often when things do not work, it comes back to a lack of guidance, for example.
+[24:09.00]Companies, particularly small and medium-sized enterprises, overestimate the costs of having a system in-house, like an AI system in-house,
+[24:17.20]because of course there are privacy concerns, there are data breach concerns, there are also environmental concerns,
+[24:22.20]and that is often due to—these concerns are kind of exaggerated because people, for example, overestimate the cost. They think it costs much more to install a system in-house than it actually does.
+[24:33.00]And the other one is guidance, right? Often when we talk to people in companies, you mentioned the shadow use of AI—
+[24:38.50]so employees not using artificial intelligence or secretly using artificial intelligence because they don't have the guidance.
+[24:44.20]Management doesn't say, "We want you to use this tool—we actually not only want you to use this tool, we have a tool in-house that you should be using for XYZ according to the skills and the problems that you have."
+[24:54.50]And I think that's particularly for firms—the backbone of the economy in countries like the UK, but also the US and in Germany, the small and medium-sized enterprises—
+[25:03.20]to have this kind of guidance and lead the way, management leading the way for the workforce.
+[25:09.20]So if we kind of take this back to where we started today's conversation, we've covered so much here in terms of the public sector, in terms of the skills gap.
+[25:16.80]What does all of this mean for the future of skill building in the modern workforce?
+[25:23.00]From my point of view, I mean, running a group here at the OII called Skillscale, you're not surprised to hear me say that skills is probably maybe one of the most important ways to leverage all of this and help to shape a sustainable future.
+[25:36.80]When it comes to skills, though, interestingly, we very, very often lack the first step, which is a map of where we actually are, right?
+[25:46.20]What are the skills that I have? What are the dormant skills that I might be having—the skills from a previous job that I'm not using?
+[25:53.00]And the reason why I'm saying this is because these skills crucially define your adaptability, right?
+[25:58.50]Being able to maybe move to a slightly different role because of technological advancement, because AI is getting better at writing emails, summarizing reports,
+[26:07.00]and if that had been a major part of my work, I obviously need to shift, and some of the skills that I had from a previous role might help in this.
+[26:14.80]And so I think having a clear idea of the skills that people actually possess is kind of maybe not the sufficient, but definitely a necessary condition for moving ahead.
+[26:25.20]And as I was mentioning about this competency framework, Fabian, and here what we tried to do was map out what are the skills needed in the public sector.
+[26:34.80]But these were not only like skills, but also attitudes: so experimentation, openness to collaboration.
+[26:42.50]These things are extremely important when you are working in teams and you want to get things done, and we are actually missing these attitudes in a lot of cases in the public sector.
+[26:54.00]So we argue for first skills around basic data literacy, data-driven decision-making, AI literacy,
+[27:02.80]but also around user-centricity: how do you develop an attitude that is user-first?
+[27:08.80]How do you think in a more agile manner and not be stuck that, "Oh, I had a plan, and then I executed 1, 2, 3, 4," but you do it in an iterative way?
+[27:19.00]You say, "Ah, okay, I tried, I test with the users, and then I go back to the drawing board."
+[27:25.20]And I think this attitude, this kind of putting it in practice, requires an ability to experiment.
+[27:33.20]But at the same time, from the institution side, it requires acceptance of failure, which is not something that public institutions are designed for.
+[27:44.80]If you fail, then basically you are held accountable for the damage because it's public money.
+[27:50.80]But I think we are losing some innovation in the public sector.
+[27:54.80]Even to adapt, as you were saying, an AI tool and develop it in-house requires a fair bit of courage to say,
+[28:02.00]"I will do it, and maybe there will be some problems, but let me try."
+[28:07.80]And maybe in the medium to long term, it pays off to have an in-house tool in terms of privacy, data protection, and so on.
+[28:15.20]So we need this experimental mindset also.
+[28:19.50]Absolutely. This kind of openness is probably on the individual end and on the organizational level one of the most crucial things generally speaking,
+[28:27.50]but particularly in a time where we are right now, because things are so uncertain, right?
+[28:33.20]If you talk to the people of the—again, the institutions that are often perceived as being very successful, big tech companies, for example, in mastering this change—
+[28:42.00]that is one of their crucial paradigms. It's like there is no failure in that sense, right?
+[28:47.50]Whenever—or let me put it differently—whenever you try something, you will definitely fail; that's part of the process, and that is the huge opportunity to learn something.
+[28:55.50]It is an indicator of making progress.
+[28:58.50]As Nelson Mandela said, it's either you succeed or you learn.
+[29:04.00]Yeah.
+[29:04.80]And what I love about what you've both shared there: you know, Fabian, you talked about skills that can adapt and transfer even between jobs;
+[29:12.50]Prateek, you talked about having a willingness to experiment and be open.
+[29:17.20]These are inherently human skills that only we can bring to our jobs.
+[29:22.00]Yes, we're talking about AI, but we're also talking about the almost sharpened role and the responsibilities that we need to take as human employees in today's day and age.
+[29:32.00]Yeah, absolutely. I mean, ultimately—we're talking about AI today; in five years from now we might no longer be talking about AI because it's become like electricity or like the computer to us, in a sense like a general-purpose technology.
+[29:44.50]But I don't want to make too many forecasts because I know forecasts in economics notoriously age badly,
+[29:50.80]but we will be talking about change in the future again, and this is essentially a conversation that we're having about change.
+[29:56.00]Absolutely. I mean, we are all knowledge workers, right? And if you are not curious and not trying different things and experimenting, then what is the point? You don't innovate.
+[30:08.50]So those attitudes that you mentioned, Veena, are extremely important for us to advance in our careers.
+[30:15.80]And my last question for both of you as we wrap this up is: you know, what's one thing you'd like the listener who is facing this AI jobs market to take away, in terms of skills, in terms of how they run their companies?
+[30:28.20]All of us feel a lot of pressure and anxiety about artificial intelligence and it taking our jobs.
+[30:35.00]And we've seen, whatever little evidence that we have, that it has not reached the level where it is so integrated that it is leading to mass layoffs and so on.
+[30:44.50]But there is a whole narrative around it that is extremely anxiety-inducing.
+[30:50.50]So first, we need to calm down and reflect.
+[30:55.00]What we need to do next is really, I think, look at what aligns with your own skills that you have currently,
+[31:02.00]then try to see what complements those skills and try to branch out and develop those skills—as you were saying, Fabian, what are the complementarities that I can bring?
+[31:10.50]As an individual, I always think about: if I have expertise in one domain and I want to venture out into a new domain,
+[31:18.20]I think about what do I bring to this adjacent domain while learning about the structure and the knowledge of that particular domain.
+[31:27.20]So I think that's a good place to start while you're finding whatever AI courses you're looking at:
+[31:33.20]not necessarily go deep into, "Oh, I want to tomorrow start coding or try to build AI apps."
+[31:40.00]Just look at where your skills are, and then link it with the adjacent field where you want to grow in.
+[31:46.80]I think my take would be to say AI is just one of many examples where we see change unfolding rather rapidly.
+[31:55.50]And that's also what I'm saying in Skilled, in the book, is that where I try to give many examples of change,
+[32:02.20]very challenging situations like the pandemic, for example, or challenging situations like, you know, we need to quickly transition into a more sustainable, ecologically sustainable economy.
+[32:13.20]And this is rapid change; this can be very stressful, particularly if you are guided by, from my point of view, false narratives of dystopian futures,
+[32:22.00]but it's also full of opportunities.
+[32:24.20]There are countless examples for people with the right mindset and the right skills that excelled not despite of this tremendous change, but because of this tremendous change,
+[32:34.00]and that's also certainly true for the age of AI.
+[32:37.20]Thank you so much, Fabian and Prateek, for joining us on this episode of The Human Interface.
+[32:41.80]Make sure to subscribe to be alerted when new episodes drop on Spotify, Apple, or anywhere else you listen to podcasts,
+[32:48.80]and follow the Oxford Internet Institute on LinkedIn and Instagram to stay abreast of our latest research and updates.

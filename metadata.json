@@ -1,0 +1,6 @@
+{
+  "name": "SoundWave",
+  "description": "Music and podcast streaming player with persistent queue, playlists, live audio visualizer, synced lyrics, and adaptive album-art themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

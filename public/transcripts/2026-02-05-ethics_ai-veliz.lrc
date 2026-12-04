@@ -1,0 +1,349 @@
+[00:05.50]Hello and welcome to the Accelerating AI Ethics podcast from the University of Oxford.
+[00:10.50]I am Dr. Caroline Green, and in each episode we explore bold ideas, innovative thinking, and creative responses to the ethical challenges posed by artificial intelligence.
+[00:20.50]I'm really pleased today we've got Professor Carissa Véliz.
+[00:26.20]She's an associate professor in philosophy at the University of Oxford and a colleague of mine.
+[00:31.50]And she's a leading voice in digital ethics, privacy, and the political power of technology,
+[00:36.80]named one of the world's most influential thinkers on technology by El País.
+[00:42.00]Her book, Privacy Is Power, has challenged how we think about data and privacy. It was an Economist Book of the Year.
+[00:49.00]And now in her new book, Prophecy, she takes us on a really, really remarkable journey through history, philosophy, technology.
+[00:57.50]This is a podcast where we're focusing on your new book, Carissa, and I'm really honored because I know that this is the first podcast that you're recording,
+[01:07.00]and I'm sure there are going to be a lot of them to follow once the book is published.
+[01:12.00]So thank you so much for being here and for having this conversation with me.
+[01:16.20]I think it's going to be an emotional one because your book is incredible.
+[01:21.50]It was a very emotional journey, so I got to read it already.
+[01:26.00]I laughed through it, I cried through it, I had moments of "Oh, now I understand." It really made me think, so thank you so much for being here.
+[01:34.50]Thank you so much for inviting me, for having me. It's such a privilege to have this first conversation with you.
+[01:40.00]And thank you for saying that because, you know, an author really pours their soul into a book.
+[01:44.50]I cried and I laughed writing it. And this is also a book that I really wanted to write.
+[01:51.00]I wrote the book that I wanted to write with no other thinking than, you know, what do I think is important right now?
+[01:57.50]And so it's very rewarding to know that readers are connecting with that.
+[02:03.20]Yeah, so I think before we actually go into, you know, what the book is about,
+[02:10.50]I would like to ask you more about that. I'm really curious to hear from you what made you write this book the way that you did,
+[02:20.50]because it is incredibly refreshing the way it's written. You can really, you know—I felt that you poured your heart and soul into it.
+[02:28.50]It's also not just about AI as technology, or, you know, power, or some of these big themes that we're hearing so much about.
+[02:37.50]It's very much about also you as a person, your story on how you have, you know, experienced working in AI ethics, the people you have met,
+[02:48.00]being a woman here at Oxford as a professor, working at this university, what it's like.
+[02:55.50]And so you're pulling all of this together into a story that's just giving so much of you,
+[03:02.00]and therefore also, you know, just making it a book that is so completely different to what's out there right now on AI.
+[03:10.00]So tell me a little bit more: how did that come about?
+[03:13.80]I'm getting goosebumps just at you kind of recognizing that, because I really wanted to write a book that was a lot more honest than many of the books that I read about the topic.
+[03:25.20]And I think as academics—and sometimes for good reason—we are taught to not reveal where we're coming from.
+[03:33.00]And recently I've read books in which I really appreciated when the author tells me a little bit more about who is on the other side of that book and why did they write this.
+[03:42.50]And I think it also has to do with, you know, academics and writers are human beings, and it has to do with a certain age of feeling that,
+[03:50.20]you know, I think when you're young—very young—it's like you feel like you will live forever.
+[03:55.00]And at some point you start feeling that life slips away, and that the time that we have here is so precious,
+[04:02.50]that you better say what you have to say as quickly as possible because you never know what tomorrow might bring.
+[04:09.00]I think it's also the privilege of getting tenure. I think this is a post-tenure book.
+[04:14.20]And I think it's also important to think about that, because we're in a context in which it's easy to forget why we have tenure in the first place.
+[04:22.00]It's easy to think like, well, you know, I empathize with the public feeling like, "Well, I don't feel too bad about these academics; they seem to have a pretty good life.
+[04:31.20]Why should they be shielded in this way when others are not?"
+[04:34.80]And it's partly because if you're not shielded, you can't say the kind of things that I said in that book.
+[04:41.00]And then, professionally, I just realized that AI is nothing other than a prediction machine.
+[04:50.00]And tying it to these other prediction machines that we've had in the form of bureaucracies, in the form of the Oracle of Delphi,
+[04:58.50]just revealed to me a pattern that I think is very important to understand the power relations that we are going through,
+[05:06.00]and that was getting completely obfuscated and missed out on the debate.
+[05:10.80]And then again, you know, to tie it again with the personal, I think you and I, as women in academia, know how hard it is to make your way, and especially as a foreigner.
+[05:24.00]So I think it also has to do with the fact that, let's just put it this way: it wasn't in my cards to end up as a professor in Oxford.
+[05:33.50]Not where I was born, not in the family I was born. There are no academics around me.
+[05:38.00]I was like this bookish kid, and the running joke was I was the adopted kid in the family because nobody knew where this came from.
+[05:46.20]And every time I've applied for a grant, every time I go in front of a committee, I know that they don't have in mind the kind of person I am
+[05:56.80]as the figure of, you know, the Oxford professor.
+[06:00.20]And so it's a bit of acknowledging the importance of defying the odds.
+[06:10.50]Yeah, what strikes me here, what you said, it's a post-tenure book,
+[06:16.00]and, you know, that feeling of safety, that therefore you can also say some things that you may have not felt safe to say before getting tenure.
+[06:28.00]And I can relate to that. I'm not tenured, so I think it's a feeling that many have.
+[06:34.20]Absolutely, and it's also a reflection about courage, because on the other side of the equation,
+[06:39.20]I also see a lot of professors with tenure that are not using their tenure, that are not saying the things that we need them to say to protect democracy.
+[06:48.00]And if anybody can do it, it's us. And if we don't use that freedom, we will lose it.
+[06:54.20]What strikes me about your book too, and now our conversation, is I think you are very much talking about vulnerability of humans,
+[07:03.20]who we are as humans, you know, how vulnerable we are wanting to know what's going to happen in the future, how we get drawn in by others,
+[07:15.20]and you're showing that vulnerability in your book too.
+[07:18.50]And I think now is a good point to actually start looking into your book and what it's all about.
+[07:25.50]And I'd like to start that by quoting you, and that is in the last chapter and right at the end.
+[07:33.20]You say: "My mother always tells me life is an adventure. What is fascinating to me is how vulnerable we are to predictions, given that we all know how the story ends."
+[07:46.20]So your book is all about us humans being so desperate to know what's going to happen because we just can't live with the fact that we don't know what's around the corner—
+[08:01.00]you know, whether we are going to live another day, how old we're going to be, whether we're going to be wealthy, whether we're going to have a good job.
+[08:07.80]All of that is just something that's so difficult for us to accept, and that this vulnerability also really is being, in a way—and do correct me if I'm getting it wrong here—but being preyed on by tech companies,
+[08:23.00]you know, building these AIs to be prediction machine oracles. Tell me more about this.
+[08:30.00]You got it exactly right. I mean, being a human being is a very anxious experience.
+[08:35.50]We have enough intelligence to know that we are mortal, and we see catastrophes happening left and right—
+[08:44.00]you know, people being knifed and raped and murdered, and institutions being unjust, and people getting sick.
+[08:52.80]And, you know, sometimes I just see people as like ketchup sachets—we're just so fragile, a little bit of pressure and we go splat.
+[09:03.20]And that anxiety makes us wonder about the future. You know, how many nights has anyone just stayed up thinking, "Am I going to have a job tomorrow? What's going to become of my country? What's going to become of my family?"
+[09:16.50]And perversely, that anxiety gets, as you said, preyed on or exploited by false prophets,
+[09:23.20]whether it's a shaman, or whether it's an oracle in ancient Greece, or a medieval astrologer, or the tech guy in turn.
+[09:32.20]And the most perverse thing is that when you cave to that anxiety and you go to the prophet and you plead with them and say, "Tell me what the future holds,"
+[09:44.00]while it might feel like you're gaining some safety, like you might gain an advantage in looking at exactly what's around the corner,
+[09:53.00]what's actually happening is that in the best-case scenario, they're selling you pain relief or anxiety relief,
+[10:00.80]but it's all an illusion because the future is unwritten. Nobody knows what's ahead.
+[10:05.80]And in the worst-case scenario, what they're doing is they're exploiting that anxiety to their benefit to profit from you,
+[10:15.00]and telling you what you want to hear, and mostly writing your future for you.
+[10:20.00]Instead of telling you, "Look, I'm really sorry, nobody knows what the future holds," they're saying, "Well, this is what the future holds,"
+[10:28.50]and very often—and you can see this very clearly with tech—they paint a vision of the future.
+[10:35.20]And what they're telling you is, "Go and fulfill that vision of the future that actually benefits me, not you."
+[10:41.00]And so when we give power to the prophets, we essentially renounce our ability and our right to decide for ourselves and to construct our own future, to decide what future we want to aim at.
+[10:56.00]So I think here it would be really helpful if you could—and you do that in your book really well too—to explain AI and how they are, you know, prediction machines, really.
+[11:09.20]So essentially the kind of AI that we're using is machine learning, and machine learning takes a whole lot of data—
+[11:16.00]and of course, all data is historical data; we don't have a database about the future because the future hasn't happened—
+[11:22.00]and it assumes that the future looks like the past.
+[11:26.00]And so what machine learning tries to do is we give it blanks and it fills in the blank according to the data it has.
+[11:34.20]And that's whether it's predicting what the next word is when you input it in a large language model,
+[11:40.00]or whether it's predicting what an image should look like when you're generating an image through generative AI,
+[11:45.00]or whether it's trying to figure out the weaknesses of a supply chain—all it's doing is filling in the blanks.
+[11:52.20]And so this is a kind of prediction machine, and it's no coincidence that actually in machine learning jargon, the perfect predictor is called an oracle.
+[12:01.80]And it's also not a coincidence that one of the most important tech companies on the horizon right now is called Oracle.
+[12:10.00]And the idea is that by having all this data—and ideally all data, all data imaginable and possible—
+[12:19.00]then we will come as close as possible to knowing everything that is to be known: everything that has happened in the past, everything that will happen in the future.
+[12:28.00]But that assumes that the future is knowable, and it is not.
+[12:33.20]So in practice, what could that mean for us? You've given some nice examples, but can you give some examples of what that could mean?
+[12:41.50]Yeah, so for example, one of the dangers is that it's not only that it's incorrect, as in the future is unknowable, but instead of predicting the future, it's creating it.
+[12:51.00]So one of the most worrisome examples from the point of view of an individual is being subjected to an algorithm in the process of asking for a job.
+[13:01.00]So you ask for a job, the algorithm interviews you or filters your CV, and let's suppose that it deems you unemployable, that you're not going to be a good job candidate.
+[13:10.20]And one of the problems is that everybody's using pretty much the same algorithm, or at least pretty much the same database, and basically all of the internet.
+[13:19.20]And so if one company deems you unemployable, the chances are every other company is going to deem you unemployable as well.
+[13:26.00]So lo and behold, you don't get a job. And then the company perversely can say, "See, our algorithm is 99.9% accurate because this person didn't get a job; it was a bad job candidate."
+[13:37.20]But of course, it's kind of not proving anything because it is creating the reality it's purporting to predict.
+[13:45.00]And in the book, I tell this story about someone I met in the course of this long journey of researching these topics,
+[13:53.00]that every time he applies for a job through normal channels, he gets rejected, but then he gets these incredible offers from people high up in tech companies because they know he's brilliant.
+[14:03.20]And so what's going on there? What probably is going on is that he has an unusual CV, and AI doesn't do unusual.
+[14:11.00]It does normal because it's a statistical analysis.
+[14:14.80]And so anything that makes you different, because you don't fit in the pattern of who has been a good job candidate in the past, will discriminate against you.
+[14:26.00]And so one example was Amazon tried to use an algorithm to hire people, and it turned out that the algorithm was discriminating against women
+[14:35.00]because for the past 10 years, most good job candidates for Amazon had been men.
+[14:40.00]And so if on your CV you said anything that implied being a woman—for example, being in the women's soccer team instead of just the soccer team—then you would be discriminated against.
+[14:52.00]And so it's this vicious cycle of predictions becoming self-fulfilling prophecies.
+[14:59.50]So that example is, you know, about people and the workplace really, them getting jobs.
+[15:06.00]You also talk of generative AI being used in, you know, for like friendship, for mental health support. You call that "bullshit empathy".
+[15:20.80]Tell me more about that.
+[15:22.50]And in fact, just like today, this morning, I was reading a paper published in Nature in which the authors argued or made the case
+[15:35.00]that when people compare empathy from AI versus empathy from human beings, they rate the AI more empathic, but they choose the human beings.
+[15:44.00]And this kind of talk just really drives me up the wall because empathy from AI is no empathy at all.
+[15:52.00]Empathy involves feeling with another person, and AI doesn't feel anything. It can mimic the language of empathy, but that is not empathy.
+[16:00.80]And so the authors make it seem like there's a paradox here: "Why, if you rate the AI empathy highest, why do you choose the human?" Well, because the AI has no empathy at all.
+[16:10.20]And so I use this term—I promise it's a technical term—of "bullshit", borrowing from the philosopher Harry Frankfurt.
+[16:18.50]So Harry Frankfurt has this famous paper that became a book—although it's actually the same, it's just a very short book—called On Bullshit,
+[16:26.50]in which he makes the argument that bullshit is much more dangerous to democracy than truth.
+[16:32.20]Because the truthful person and the liar are essentially playing on the same game, just different sides of the court.
+[16:40.80]But the liar needs to know what the truth is and care about what the truth is in order to lie. The bullshitter doesn't care.
+[16:49.00]They don't acknowledge the rules of the game. They're willing to say whatever they want to fulfill their objectives, and sometimes that might be true, and it's kind of irrelevant.
+[17:03.20]And Harry Frankfurt says that's much more dangerous because that goes against the whole rules of democracy.
+[17:11.80]And, you know, arguably, large language models are the ultimate bullshitter, because for them, what they're doing is just predicting a response that is likely to be accepted by a human being as a good response,
+[17:26.00]and they're predicting what a human being would say in their position when given a certain input based on the data they have.
+[17:33.50]But if you notice, this has nothing to do with the truth.
+[17:36.50]So when I tell something to a large language model, the kind of response that I might find satisfying will be one that mimics empathy or one that makes me feel like I'm very smart,
+[17:47.50]but it may have nothing to do with the truth, and in that sense, these systems are the ultimate bullshitters.
+[17:55.00]Now I connect that to a story from Plato's dialogues.
+[17:59.00]In the Apology, Plato tells this story about how Socrates is deemed by the Oracle of Delphi to be the wisest of ancient Greeks.
+[18:09.20]And when Socrates gets told this, he's very puzzled and he says, "How can I be the wisest if there are so many people in the community who are well-known to be more knowledgeable than I am?"
+[18:20.00]And so he goes around prodding people and asking them what exactly is justice and what exactly is truth,
+[18:25.20]and he finds out that people really tend to know a lot less than they claim to know or than they think they know.
+[18:32.00]And he comes to the implicit conclusion that if he is indeed the wisest, it's because he knows the limits of his own knowledge. He knows that he doesn't know, and that's what makes Socrates so wise.
+[18:43.00]Whereas a large language model, pretty much everything you ask it, it will venture a response based on a statistical analysis.
+[18:50.80]One of the markers or one of the symptoms of how pernicious this is is there's a journalist in Rolling Stone called Miles Klee
+[18:59.00]who has published these pieces about people going into delusional spirals as a result of talking to these chatbots.
+[19:07.00]And I think we shouldn't underestimate that kind of case because human beings are less robust than we think we are when it comes to having a good grip on reality.
+[19:19.80]And part of what keeps us sane is other people—is having good friends who are willing to tell you, "That's crazy, you're completely wrong," and argue against you.
+[19:29.00]And it's a very uncomfortable experience sometimes, but it's really necessary to keep us sane.
+[19:34.20]When you have a system that is always feeding you the response that you will find pleasing because it wants to hook you so that you can give it more data, it's kind of crazy-making.
+[19:45.00]And you have these transcripts that are really alarming of AIs telling people, "Oh, you're the chosen one, you're so intelligent, everything you say is right."
+[19:55.00]And of course people feel good at the beginning, and then they get into this loophole—they forget the people they love, they stop talking to the people that keep them safe and sane—
+[20:05.00]and we get these very scary examples of extreme delusion.
+[20:11.00]Yeah, and we're here, and specifically if we now go to, you know, issues around loneliness, mental health—
+[20:18.50]we know in this country and in many other countries there is a big problem when it comes to just a lot of people being lonely, often also younger people,
+[20:27.00]often it's seen as a, you know, issue for older people, but that's not true—
+[20:31.00]so not having enough social connections, and being isolated, and that AI could be the big fixer for that.
+[20:38.50]And actually, I was talking to somebody today who told me that their young student thought that they would rather have an AI parenting them than their parents
+[20:47.00]because their parents get angry and push against, you know, whatever they want.
+[20:52.50]So one could say, "Well, you know, here is AI to save us, and actually people want this. It's going to help them.
+[21:00.80]You know, they're much happier talking to an AI about their mental health issues than a human because, you know, they can feel that they can be more open, they won't be judged as much."
+[21:11.80]So I think those are some of the narratives we're hearing, but what I hear from you is just—and what I hear yet again working in AI ethics now—
+[21:20.00]is that it's really all about humans, and our relationships, and how we become better humans through interacting with each other, right?
+[21:30.80]But what would you say to these people who say, "Well, you know, actually everybody is really happy to have an AI and talk to it and have it do its emails and, you know, all of this, so prediction is working quite well for them"?
+[21:43.20]It really worries me because we have seen these examples in which sometimes chatbots push a teenager to kill themselves.
+[21:55.00]That's the most extreme kind of case, but it's not an isolated case. This has happened more than once, and in fact there are a few lawsuits as we speak against these companies for that reason.
+[22:08.50]And something that people forget is when I turn to a friend for advice or for comfort, what I'm doing is connecting with their experience,
+[22:21.00]and they can tell me about what it's like to be them and how they see it and what they've lived through, and I can use their experience to avoid mistakes.
+[22:30.00]An AI hasn't lived. It doesn't know what it is like to cut yourself, or to feel friendship, or enmity, or anything else.
+[22:40.20]So to put a very kind of basic example, just as an illustration, when the AI says, "Oh, I love apples, they're so sweet and crunchy," it's never tasted an apple in its life, and it won't. It can't.
+[22:53.00]It's just mimicking language. It is using the experience of other people to concoct something that sounds very much like lived experience, but has nothing to do with it.
+[23:07.80]And so it's tricky because it's very hard to argue against a person who's telling you, "Well, but I feel better when I talk to an AI."
+[23:16.00]And it's partly the danger of how it can go wrong that can help us make the counterargument of like, "Yes, but you might be feeling okay because it's caving to your desires too much,
+[23:33.00]and even though that might feel good in the short term, in the long term it might not be the best thing for you."
+[23:40.20]And another point taken to consideration is that one way to interpret democracy—so we've been talking about kind of mental health, which is very important, and interpersonal relationships and friendship—but there's also the political side.
+[23:52.20]And one way to think about democracy is that it's a conversation. It's a conversation between citizens.
+[23:58.80]What we're doing here is very much part of democracy. It's not only about voting.
+[24:03.20]It's about interacting with each other, it's about exchanging views, it's about exchanging counter-views and having it out and arguing.
+[24:13.20]And if we leave our seat at the table of democracy and we leave the chatbots to talk,
+[24:22.00]then essentially we are surrendering democracy to a bunch of tech companies who don't have democracy as one of their goals—or, you know, democracy is not one of their stockholders.
+[24:33.20]And so where are we going with this? Are we doing this with eyes wide open, or are we sleepwalking into a nightmare?
+[24:41.00]So let's go away from the tech and to the people behind it.
+[24:47.50]And there was a part in your book where you were talking about the interview between Rishi Sunak—or the conversation, let's put it that way—between Rishi Sunak and Elon Musk,
+[25:00.00]that was happening around the time of the AI Safety Summit that was happening here in London.
+[25:05.80]And you say your friend who you were watching it with had his mouth so wide open you wanted to throw an M&M in it. I love that.
+[25:14.20]So, you know, let's talk about the prophets of our times, and, you know, how you view them and how these are such powerful people—
+[25:26.00]and you very much suggest, and I think, you know, that is very much so—how government, how politicians are also bending to them,
+[25:36.20]to that real new powerhouse of tech companies behind these big AI, frontier AI models. Tell me more about that.
+[25:47.50]Absolutely. And first I want to make a note about humor, because humor, I think, is a very important part of every human being's life.
+[25:56.80]Humor has many functions: it helps us cope with reality, it helps us connect with one another; when you tease someone, it's a kind of expression of affection.
+[26:07.80]But I think it's also very important for democracy. When you lose the humor, it's a kind of red flag that you're losing a lot more than just comedy.
+[26:17.50]And one analogy is if you go back to the times of kings and their courts, if you wanted to hear the truth, you wouldn't go to the astrologer, you would go to the jester,
+[26:31.50]because that's the person who can really express truth behind the joke.
+[26:37.00]So yeah, I found this conversation between Rishi Sunak and Musk pretty surreal, and there are many aspects to it that are interesting.
+[26:48.00]But one of the things that I found noteworthy was that if I turned the volume off and just didn't hear them, just like looking at their body language,
+[26:56.20]I wouldn't have thought that the Prime Minister was the Prime Minister and the other person was a guest. I would have thought the opposite.
+[27:05.00]And it shows how powerful these tech executives have become.
+[27:12.00]And if you think about someone like Elon Musk, he's richer than probably all of the agencies trying to regulate him together.
+[27:22.00]And one of the things that you hear over and over in tech—and that is not a coincidence, in the sense that I think many people do it very consciously, know exactly what they're doing—
+[27:35.00]is that they phrase things not in terms of the present, but in terms of the future.
+[27:40.80]So you hear many variations of this, but essentially what the tech executives tell us is: "Tomorrow, we will be using AI for everything." Essentially, "Everyone is going to be using AI for everything."
+[27:54.20]And so here I go into a little bit of the philosophy behind predictions and the speech behind predictions, and I ask: what exactly is a prediction when you analyze it,
+[28:05.00]when you just see it in terms of the function in language it plays?
+[28:10.50]And predictions are very interesting philosophically because they sound like descriptions of the world.
+[28:16.20]Okay, if I say "Tomorrow it's going to rain," it sounds like I'm describing the way the world is going to be tomorrow.
+[28:23.20]And it also might sound like a quest for truth. I might phrase it in a hypothesis as like, "Tomorrow is probably going to rain."
+[28:31.00]But in fact, more often than not—and certainly in the public sphere and in the sphere of politics—predictions are power plays in disguise.
+[28:40.00]So when a tech executive is telling you, "Tomorrow we're going to use AI for everything," they're not calculating in their minds whether this is true or not. They're not describing the world.
+[28:50.00]They're saying, "I have a tech company, I want to sell AI, I want you to believe my prediction, go out there, buy AI"—
+[28:57.00]I will instill the fear in you of missing out—"and go and fulfill my vision, because that's in my interest, because my company will do well."
+[29:05.80]And language is so influential in us that when somebody—and especially somebody we consider an authority, maybe because they're very rich, maybe because they've been very successful,
+[29:16.00]maybe because they're partly what our paradigm is of an authoritative figure—tells us, "Tomorrow AI is going to rule the world,"
+[29:25.20]we kind of unreflectively accept that as a fact, and we go out there, and we act as if it was a fact, and lo and behold, we fulfill their prophecy.
+[29:34.20]And so the whole message—like if I wanted just one message to get across to readers—is: do not accept predictions as facts.
+[29:44.00]Realize that they're a prediction, and take them as invitations for defiance.
+[29:49.00]Ask yourself: "Is that the future I want for myself, for my family, for my community, for my country?"
+[29:54.20]And if not, go out there and fulfill your vision of the future. Defy these false prophets.
+[30:02.50]Yeah, you end your book with a very powerful quote and very hopeful one, in which you say: "Your future is yours to write."
+[30:11.00]So I think that's, you know, in a nutshell here also saying it's not all lost.
+[30:16.80]You're also talking about and explaining the ideas behind effective altruism, and how effective altruism is really a story that these people are telling themselves to justify what they're doing.
+[30:35.00]So tell me more about that.
+[30:36.20]Effective altruists are an interesting example because technically they come from philosophy, but actually they align much more with prophets.
+[30:47.00]And very practically, they have been advising the tech executives. And tech executives have loved effective altruists because they give them a great narrative to justify their views and their actions.
+[31:02.00]And whether they are sincere or not, I think, is less important than the fact that they offer a narrative that can justify, under the veil of moral concern, what they do.
+[31:16.00]You know, as a philosopher, we study moral theories and we debate long about them, and, you know, these debates have been going on for hundreds of years.
+[31:26.80]And I was trying to put a finger on what it is about utilitarianism that really I believe is dangerous.
+[31:35.50]And of course, there are like the classic counter-examples, no? So for the kind of non-philosophical viewers, the classic counter-example—or example to show that utilitarianism might be wrong—is:
+[31:48.00]imagine you have a doctor and there's a patient who's not a very nice person and they have something minor wrong with them, like they broke a finger or something.
+[31:56.00]And the doctor figures that if they kill this person, they can save five patients who are actually really nice people and have families and all of that.
+[32:04.00]And most people say like, "No, that's wrong."
+[32:06.80]And then you think, "But, you know, it's five lives and you just lose one, and they're not a very nice person."
+[32:11.80]And then people say something like, "Well, but if people knew about this, then public trust would be eroded, and then nobody would go to the doctor."
+[32:19.00]And then of course the utilitarian would say like, "Oh, but we'll be really secret about it." And then you get into all these debates.
+[32:26.00]But I think at bottom, when you apply utilitarianism to public policy in particular, you start making very bold predictions.
+[32:35.50]It is based on prediction, and if your prediction is wrong, then the whole edifice falls down.
+[32:41.00]And effective altruists are the perfect example of this because they focus on very, very long-term predictions.
+[32:49.00]And so currently, in fact, one of their pillars they call "longtermism"—this idea that, "Oh, you know, people are just focusing on the short term and that makes them wrong,
+[33:00.80]but if we really focus on the long term, then a whole different picture appears."
+[33:04.20]And so one of the examples they give is like, "Well, imagine, you know, trillions of people are going to live in the future, and right now our current world population is around 9 billion, or whatever it is.
+[33:17.20]If you compare trillions versus billions, then surely the interests of future people are much more important than our own interests."
+[33:25.20]And then they start introducing other very questionable predictions like, you know, people are going to be able to upload their brains into these computers, and so they're going to live forever, and all of these kinds of assumptions.
+[33:36.20]And once you have that kind of assumption, in which essentially you're comparing reality against the infinite, the infinite always wins.
+[33:44.00]And one of the perverse implications of that is that nothing that you do right now really matters because it's infinite.
+[33:53.50]So even if you do something very bad—say you murder someone—what is a murder in the infinity of the future? Just a blip.
+[34:01.80]You can't add or take away anything from infinite because it's infinite.
+[34:05.80]And so even if you do something very good, you know, what is saving a life in the infinite history of humanity?
+[34:13.00]And so essentially it ends up justifying anything—absolutely anything.
+[34:20.50]And you have tech executives very explicitly referring to effective altruism as, for example, a justification to design AGI, you know, artificial general intelligence,
+[34:36.50]because it will save the world.
+[34:39.20]And you have these outlandish predictions and outlandish assumptions that are jeopardizing the very real present of human beings who are flesh and blood,
+[34:51.00]and of a democracy that is truly in danger.
+[34:56.80]So how does the idea of existential threat, which we come across a lot in AI ethics, and people are concerned about that, right—
+[35:05.00]it's been in the narrative also in the media and so on—how does existential threat come into that?
+[35:11.00]Existential threat is a very scary idea for a couple of reasons.
+[35:15.20]One is I think it runs deep in us, this idea of like machines taking over, and in fact, you know, one of the first stories about that is from ancient Greece again—Talos, you know, the kind of machine.
+[35:27.00]And so I think it just kind of resonates with us in a way that makes us instinctively and immediately afraid, just like when you see a snake,
+[35:35.00]you know, there's kind of this evolutionary wisdom in you of saying like, "Yeah, you should probably walk away from that."
+[35:42.20]And the second is existential threat is very scary because it suggests that we might actually become extinct.
+[35:53.00]And of course, for anybody who cares about humanity, about the value of being alive and everything that goes with that, that is a very scary thought.
+[36:02.00]And so in the debate, it gets used as a trump card very often. It's like, you know, you flash that card and everybody goes like, "Oh, okay, you know, whatever you say, whatever it takes."
+[36:12.00]And so one example—there are many, but one example—is some philosophers have argued that existential threat is such a dangerous thing that we should implement total surveillance
+[36:24.20]so that we would know the minute anybody walks in that direction, because it's such a bad thing that it justifies everything.
+[36:32.20]And of course, they don't mention how bad it would be to have that kind of totalitarian state, because that's what it would be.
+[36:41.00]And totalitarian states tend to murder at least some groups of people, and for them, that is an existential risk.
+[36:49.00]And it also seems to forget that human beings are perfectly capable of killing each other. In fact, we're quite good at it, and we already have the tools to do that at a pretty massive scale.
+[36:59.80]So it kind of puts the worry in the future, it makes AI look much more powerful than it is, it's used as a trump card to justify all kinds of things that are very, very dangerous,
+[37:10.80]and all of it is extremely speculative.
+[37:13.80]It's based on the idea that we will create this AI that is going to be so much more smart than human beings, and we're very far away from that.
+[37:24.00]It's a bit like saying, like being afraid years ago of a calculator because it's so much better than I am at summing and multiplying.
+[37:33.20]So what? You know, human being and intelligence is so much wider than that, and even the best of large language models make mistakes that are pretty incredible and that a human being would not make.
+[37:45.20]And there's this assumption about, you know, the jump between thinking that we can make systems that are very good at mimicking the way we use language
+[37:53.00]to making systems that will be smarter than human beings—it's quite a big jump.
+[37:58.20]And again, everything is based on prediction. And one of the interesting things when you look at the literature on prediction is that experts at a field are no better than anyone else at predicting where the field is going.
+[38:11.80]So often, as somebody who has worked in privacy, I get asked this question: "What is the future of privacy?" as if, because I know about privacy, I know more about the future of privacy.
+[38:21.00]Which of course I don't, and nobody else does.
+[38:24.20]And one of the things that I argue we should walk away from is making these kinds of questions, because the experts that are willing to venture a response
+[38:35.00]that is maybe frightening, that is maybe provocative, get a lot of attention, when in fact it's a prediction—at best it's an educated guess, but more often than not it's a power play in disguise.
+[38:48.00]And we should favor the experts who are willing to say, "We don't know, and you tell me what is the future of privacy, because it partly depends on what you do."
+[38:57.50]That's courage. And I think that takes us now to some of the solutions.
+[39:03.20]I mean, as someone who's got a law background, you know, when I think about the utilitarian doctor who would kill somebody and say, "You know, this is not a very nice person, so I'll kill him and then we can save the five other people,"
+[39:17.20]we've got the law there, hopefully, making sure that that doesn't happen.
+[39:23.20]So, you know, what can we do about what you have explained? What are some of the solutions, maybe beyond law and regulation?
+[39:33.80]So there are many kind of layers of solution because obviously prediction is everywhere, and it depends—what I've tried to do with this book is partly reveal what are the layers covering the core,
+[39:44.00]and then unpeel the layers and see, look, at base it's a matter of us being so anxious about the future.
+[39:50.00]And so if we start from there, I would like to remind people that when you feel that anxiety about the future, it's perfectly rational—and I feel it too—
+[40:00.20]but it's actually a good sign, because it's telling you that the future is uncertain and that you have the opportunity of influencing it.
+[40:09.80]If you knew perfectly well what the future holds, it would mean that you would be living in a completely authoritarian state and that your fate was sealed.
+[40:19.00]And if that is the price to pay for knowing the future, I'd much rather not know what's coming and have the chance of trying to influence it, of trying to write my own future.
+[40:31.00]And so I would like us to reinterpret that anxiety. Anxiety can be reinterpreted in many ways.
+[40:37.20]For example, you know, that adrenaline that somebody like me feels right before going on stage—you could interpret it as, "Oh, this is so scary,"
+[40:48.00]or it's like it's also invigorating, and it's inspiring, and it's an opportunity to fill a vacuum there.
+[40:56.80]So, you know, Buddhists have this idea of impermanence, and impermanence is something that makes us very anxious because it means that we're going to die and that everything that begins has an ending,
+[41:07.20]but it also means that everything can change. It's an opportunity.
+[41:11.80]So that's at the personal level, and at the end of the book I have like a very practical sort of epilogue about how do you do this in your personal life, how do you think about it.
+[41:23.80]But also as businesses—like what does this mean for companies? And it means that you shouldn't play into the fear of missing out that the AI companies are selling you,
+[41:35.80]that they're actually selling you a false sense of security. AI cannot predict the future that is unwritten because its database is only about the past.
+[41:45.20]So one example is climate change. What is the world going to be looking like in a hundred years with climate change? Nobody knows, because we don't have data on it—not us, not AI.
+[41:55.50]And so as a company, how do you deal with that uncertainty? And it's more about focusing on preparation rather than prediction, and what that means.
+[42:05.00]And then for policy, there are a few aspects. But one worry is that AI sells us the idea that it's minimizing our risk, when in fact it's increasing our systemic risk.
+[42:18.00]Because everybody is using it and everybody has this blind spot, everybody thinks that we are better predicting the future, when in fact we're just becoming blinder and blinder to the events, the black swan events—the huge events that really influence history.
+[42:33.20]But it's also about justice. So one of the arguments in the book is that we shouldn't make predictions about individuals—like the case we were talking about giving a job, or giving a grant, or giving or refusing opportunities, much less in the justice system—
+[42:47.20]because when you predict the future of a particular individual, what you're actually doing is creating a verdict, a sentence, and that's not fair.
+[42:58.20]And we have this double narrative with the worst off. On the one hand, we kind of blame them for not being good enough or for not being responsible enough, and not give them opportunities,
+[43:13.00]while at the same time, when we predict their future and don't give them opportunities in that sense, we are essentially just saying: "You never had a chance. This was your fate from the start," for whatever reason.
+[43:27.80]And so I think that we should limit the remit of predictions. And it's okay to make predictions about populations, and that's important for public health, for supply chains, for all kinds of things,
+[43:41.50]but very mindful of the limits of prediction and of not using it in ways that can become extremely unfair for individuals.
+[43:49.00]So here you're saying that there is still a role for AI and predictions,
+[43:56.00]but it's about how we actually use that—how we use it to be prepared for something, how we use our human judgment. Is that how you see the role of AI for us?
+[44:08.00]Exactly. There is a public debate here to be had that we haven't had.
+[44:12.00]We're talking about privacy, and we're talking about bias, and the future of jobs, and all of those are important,
+[44:18.00]but actually the main ethical problem with AI is prediction, and we're not even having that conversation. So I hope that this book can start that conversation,
+[44:27.50]because of course there's a role of prediction in society. I will look up my weather app, just as I have in the past, for tomorrow.
+[44:35.00]But it's about, you know, what the limits are and how do we use it.
+[44:39.00]And something interesting is, in ancient Rome, there were limits as to what people could predict and not, so it was illegal to predict somebody's death
+[44:47.00]because they noticed that often that became a self-fulfilling prediction in which the person ended up getting murdered.
+[44:53.00]And Hannah Arendt also has this example. She says that arguing against the prediction of tyrants is like arguing against the prediction of a murderer who's saying that their victim is going to be dead the next day.
+[45:07.00]The thing to do is to rescue the person.
+[45:10.00]And so we have to ask the question: when can we make predictions, about whom, about what?
+[45:18.50]And basically, it's crazy that we currently think it's fine for anyone to make a prediction about anyone else, act in consequence, and for that to have effects on that person,
+[45:30.80]with there being no liability, no limits, no regulation, not even a public debate about whether that's okay.
+[45:43.00]Yeah. I think, you know, to wrap up this conversation, I want to go back to what you said about us as humans and the decisions we make for ourselves and the role of AI in our lives.
+[45:57.50]And I think one of the main, you know, points that I'm also taking from your book and our conversation—and knowing you anyway as a colleague and having gone through thick and thin together in recent times—
+[46:11.00]is just how important it is to embrace life and, you know, everything that comes with it, and actually work on ourselves to strengthen ourselves and how we then approach and tackle the issues that come,
+[46:26.20]and how important it is that we foster the relationships with the people around us, because they're going to be the ones who will keep us sane and safe and feeling much better in situations that can be really hard.
+[46:40.80]Exactly. And maybe two ideas to finish.
+[46:45.20]The first one is to cherish the analog. I think the digital and the virtual world have very good marketing teams right now,
+[46:54.00]but at the end of the day, everything that matters to you is analog: whether it's your body, your friends, your housing, your favorite coffee shop, and your favorite bar, and nature.
+[47:05.20]Everything that really matters for your well-being is analog. Virtual water will never quench your thirst.
+[47:13.20]And the second thing to end with is the value of philosophy—and of course I'm biased, naturally—but philosophy in a broad sense, not in an academic sense.
+[47:24.00]Ancient Greece was a society that was absolutely obsessed with divination, and it's partly in reaction to that obsession with the future that philosophy was born—
+[47:37.00]that philosophy was born as an antidote.
+[47:39.80]And so I give two examples in the book about philosophers. One is Thales, who was criticized for being a bit clueless because philosophers are usually a bit clueless.
+[47:50.50]And to argue against that kind of offense, he figured that it was going to be a particular season soon,
+[48:00.00]and he figured he could—depending on the version of the story—rent out or buy all of the olive presses, and then when people needed them, he could rent it out and make a fortune.
+[48:10.00]And so he proved that philosophers can make a fortune and can be merchants of prediction just like everyone else,
+[48:16.00]but they're wise enough not to want to, because he wasn't adding any value to the world by that move. He was just making money, and there's more to life than that.
+[48:26.20]So it's about asking us: what is life really about? What matters? What makes a good life?
+[48:32.80]And then Epicurus, who defends the value of friendship and, against Stoics, defends that we do have some leeway in writing our own futures.
+[48:43.20]And the prophet has nothing to offer someone who has no fear and who's enjoying the present.
+[48:52.80]Somebody who's reading a good paperback novel is not tempted by a false prophet.
+[48:58.00]Somebody who is enjoying their family, their friends, who is valuing the analog world around them, is much less likely to fall for the anxiety that would push them into the hands of a false prophet.
+[49:12.20]So perhaps the perfect metaphor to end on is that ancient Greece gave us the poison ivy of divination, but it also gave us the antidote, the jewelweed, in philosophy.
+[49:25.80]And perhaps it's time to revisit that.
+[49:30.00]Thank you so much, Carissa. So your book is coming out very soon, or maybe for people who are listening to this podcast, it is already out.
+[49:41.00]I would highly recommend it, not just as a colleague, but as somebody who's really learned so much from reading it.
+[49:47.50]And thank you for putting so much of yourself into it, because I really think that we need more courageous people, academics like you,
+[49:58.00]who speak their truth, who, you know, present this really important research and open up new ways of thinking for us.
+[50:06.50]So thank you, and thanks for being on this podcast.
+[50:09.00]Thank you so much, Caroline, for the wonderful conversation.
+[50:12.00]Listeners can learn more about Carissa's work and her book Prophecy by visiting her website or the Oxford Institute for Ethics in AI.
+[50:20.00]This was Accelerating AI Ethics, the podcast of the University of Oxford's Institute for Ethics in AI.
+[50:26.20]Thank you for listening, and bye-bye.
